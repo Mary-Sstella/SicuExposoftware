@@ -17,7 +17,7 @@ function BottomNav() {
   const { pathname } = useLocation()
 
   return (
-    <nav className="md:hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-50
+    <nav className="md:hidden fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 z-50
                     bg-white border border-gray-200 rounded-full px-4 py-2 shadow-2xl
                     flex items-end gap-1">
       {navItems.map(({ icon: Icon, label, path }) => {
