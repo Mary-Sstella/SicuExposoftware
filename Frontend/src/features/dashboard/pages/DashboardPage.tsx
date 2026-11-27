@@ -26,7 +26,7 @@ function DashboardPage() {
   const yTick = { fontSize: 11, fill: isDark ? '#94a3b8' : '#475569' }
 
   return (
-    <div className="flex-1 p-4 md:p-8 pb-32 md:pb-8 overflow-y-auto bg-slate-100 dark:bg-gray-950">
+    <div className="flex-1 p-4 md:p-8 pb-24 md:pb-8 overflow-y-auto bg-slate-100 dark:bg-gray-950">
 
       <div className="mb-6">
         <h1 className="text-2xl font-bold text-gray-800 dark:text-white">Bienvenido, Administrador</h1>
@@ -40,7 +40,7 @@ function DashboardPage() {
         <StatCard title="Asistencias Hoy" value={loading ? '...' : summary?.asistencias_hoy ?? 0} icon={<CalendarCheck size={20} className="text-violet-500" />} description="Registradas hoy" change={summary?.asistencias_hoy_change} changeLabel="vs. ayer" path="/asistencia" />
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 md:mb-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
         <div className="col-span-1 md:col-span-2 bg-white dark:bg-gray-900 rounded-2xl p-6 shadow-md border border-gray-200 dark:border-gray-800 hover:shadow-lg transition-shadow duration-200">
           <div className="mb-5">
             <h2 className="text-base font-semibold text-gray-700 dark:text-gray-200">Asistencia Semanal</h2>
