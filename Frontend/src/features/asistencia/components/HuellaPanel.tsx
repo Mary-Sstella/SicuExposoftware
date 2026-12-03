@@ -163,7 +163,7 @@ function HuellaPanel({ onClose, onAsistenciaRegistrada }: Props) {
                             <CheckCircle2 size={56} className="text-green-500" />
                             <div className="text-center">
                                 <p className="text-base font-black text-gray-800">{resultado.estudiante?.nombre}</p>
-                                <p className="text-sm text-green-500 mt-1">Almuerzo entregado ✓</p>
+                                <p data-cy="huella-ok" className="text-sm text-green-500 mt-1">Almuerzo entregado ✓</p>
                             </div>
                         </>
                     )}
@@ -175,7 +175,7 @@ function HuellaPanel({ onClose, onAsistenciaRegistrada }: Props) {
                                 {resultado.estudiante && (
                                     <p className="text-sm font-bold text-gray-700 mb-1">{resultado.estudiante.nombre}</p>
                                 )}
-                                <p className="text-xs text-red-400">{resultado.mensaje}</p>
+                                <p data-cy="huella-error" className="text-xs text-red-400">{resultado.mensaje}</p>
                             </div>
                             <div className="flex gap-2 w-full">
                                 <button onClick={reiniciar}

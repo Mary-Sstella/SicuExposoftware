@@ -23,3 +23,14 @@ dist-ssr
 *.sln
 *.sw?
 .env
+dist-pruebas
+cypress/videos
+cypress/reports
+cypress/fixtures/*.pdf
+cypress/fixtures/*.png
+cypress/fixtures/*.jpg
+cypress/fixtures/*.zip
+cypress/fixtures/*.docx
+cypress/fixtures/*.y4m
+
+cypress/screenshots/**/*(failed)*.png

@@ -154,7 +154,7 @@ function InscripcionPage() {
       <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center">
         <FileCheck size={40} className="text-green-500" />
       </div>
-      <h2 className="text-2xl font-bold text-gray-800">¡Solicitud enviada!</h2>
+      <h2 data-cy="solicitud-enviada" className="text-2xl font-bold text-gray-800">¡Solicitud enviada!</h2>
       <p className="text-sm text-gray-400 leading-relaxed">
         Tu registro fue enviado exitosamente.<br />
         El administrador revisará tu solicitud y recibirás una respuesta pronto.
@@ -224,7 +224,7 @@ function InscripcionPage() {
                 <label className="text-xs text-gray-500 mb-1.5 block">Número de cédula</label>
                 <input name="cedula" value={form.cedula} onChange={handleChange}
                   placeholder="Número de identificación" className={fieldClass('cedula')} />
-                {errores.cedula && <p className="text-xs text-red-500 mt-1">{errores.cedula}</p>}
+                {errores.cedula && <p data-cy="error-cedula" className="text-xs text-red-500 mt-1">{errores.cedula}</p>}
               </div>
               <div>
                 <label className="text-xs text-gray-500 mb-1.5 block">Género</label>
@@ -326,7 +326,7 @@ function InscripcionPage() {
               <label className="text-xs text-gray-500 mb-3 block">Días que asistirás al comedor</label>
               <div className="flex flex-wrap gap-2">
                 {DIAS.map(dia => (
-                  <button key={dia} type="button" onClick={() => handleDia(dia)}
+                  <button key={dia} type="button" data-cy={`dia-${dia}`} onClick={() => handleDia(dia)}
                     className={`px-4 py-2 rounded-xl text-sm font-medium transition-all
                       ${form.dias_semana.includes(dia)
                         ? 'bg-gradient-to-br from-purple-600 to-fuchsia-500 text-white shadow-sm'
@@ -347,7 +347,7 @@ function InscripcionPage() {
                   <label className={`flex flex-col items-center justify-center w-full h-36 border-2 border-dashed rounded-2xl cursor-pointer transition-all
                     ${errores[field] ? 'border-red-400 bg-red-50' :
                       form[field] ? 'border-violet-400 bg-violet-50' : 'border-gray-200 bg-gray-50 hover:border-violet-300 hover:bg-purple-50'}`}>
-                    <input type="file" accept=".pdf,image/png" className="hidden"
+                    <input type="file" data-cy={`archivo-${field}`} accept=".pdf,image/png" className="hidden"
                       onChange={e => handleFile(e, field)} />
                     {form[field] ? (
                       <div className="text-center px-3">
@@ -365,7 +365,7 @@ function InscripcionPage() {
                       </div>
                     )}
                   </label>
-                  {errores[field] && <p className="text-xs text-red-500 mt-1">{errores[field]}</p>}
+                  {errores[field] && <p data-cy={`error-${field}`} className="text-xs text-red-500 mt-1">{errores[field]}</p>}
                 </div>
               ))}
             </div>
@@ -373,7 +373,7 @@ function InscripcionPage() {
         )}
 
         {errorEnvio && (
-          <div className="flex items-center gap-2 mt-6 px-4 py-3 bg-red-50 border border-red-200 rounded-2xl text-sm text-red-600">
+          <div data-cy="error-envio" className="flex items-center gap-2 mt-6 px-4 py-3 bg-red-50 border border-red-200 rounded-2xl text-sm text-red-600">
             <AlertCircle size={16} className="shrink-0" />
             {errorEnvio}
           </div>
@@ -388,12 +388,12 @@ function InscripcionPage() {
           ) : <div />}
 
           {step < 3 ? (
-            <button onClick={() => { if (validarPaso()) setStep(s => s + 1) }}
+            <button data-cy="siguiente" onClick={() => { if (validarPaso()) setStep(s => s + 1) }}
               className="px-8 py-2.5 bg-gradient-to-r from-purple-600 to-fuchsia-500 text-white rounded-xl text-sm font-semibold hover:opacity-90 transition shadow-sm">
               Siguiente
             </button>
           ) : (
-            <button onClick={handleSubmit} disabled={enviando}
+            <button data-cy="enviar-solicitud" onClick={handleSubmit} disabled={enviando}
               className="flex items-center gap-2 px-8 py-2.5 bg-gradient-to-r from-purple-600 to-fuchsia-500 text-white rounded-xl text-sm font-semibold hover:opacity-90 transition shadow-sm disabled:opacity-60">
               {enviando && <Loader2 size={15} className="animate-spin" />}
               {enviando ? 'Enviando...' : 'Enviar solicitud'}

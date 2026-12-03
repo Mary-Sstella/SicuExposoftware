@@ -94,7 +94,7 @@ function EscanerQR() {
                 <div className="flex flex-col gap-3">
                     <div className="flex items-center gap-2 text-green-600 dark:text-green-400">
                         <CheckCircle2 size={18} />
-                        <span className="text-sm font-bold">Asistencia registrada</span>
+                        <span data-cy="qr-ok" className="text-sm font-bold">Asistencia registrada</span>
                     </div>
                     <div className="bg-green-50 dark:bg-green-900/20 rounded-xl p-4 flex flex-col gap-1.5 border border-green-100 dark:border-green-900/40">
                         <p className="text-base font-black text-gray-800 dark:text-gray-200">{resultado.nombres} {resultado.apellidos}</p>
@@ -117,7 +117,7 @@ function EscanerQR() {
                 <div className="flex flex-col gap-3">
                     <div className="flex items-center gap-2 text-red-500 dark:text-red-400">
                         <XCircle size={18} />
-                        <span className="text-sm font-bold">{error}</span>
+                        <span data-cy="qr-error" className="text-sm font-bold">{error}</span>
                     </div>
                     <button onClick={iniciarScanner} className="flex items-center justify-center gap-1.5 text-xs text-violet-600 dark:text-violet-400 hover:underline">
                         <RefreshCw size={12} /> Intentar de nuevo

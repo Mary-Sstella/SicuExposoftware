@@ -193,6 +193,7 @@ function SolicitudesPage() {
                 solicitudesPagina.map(i => (
                   <tr
                     key={i.id_inscripcion}
+                    data-cy={`solicitud-${i.id_inscripcion}`}
                     onClick={() => handleSelect(i.id_inscripcion)}
                     className={`border-t border-gray-100 dark:border-gray-800 cursor-pointer hover:bg-purple-50 dark:hover:bg-gray-800 transition-colors ${
                       selected?.id_inscripcion === i.id_inscripcion ? 'bg-violet-50 dark:bg-violet-900/20' : ''
@@ -299,11 +300,11 @@ function SolicitudesPage() {
                     <div>
                       <p className="text-xs text-gray-400 mb-2">Documentos</p>
                       <div className="flex flex-col gap-2">
-                        <a href={selected.sisben_url} target="_blank" rel="noreferrer"
+                        <a data-cy="doc-sisben" href={selected.sisben_url} target="_blank" rel="noreferrer"
                           className="flex items-center gap-2 px-3 py-2 bg-gray-50 dark:bg-gray-800 rounded-xl hover:bg-violet-50 dark:hover:bg-violet-900/20 hover:text-violet-600 transition text-sm text-gray-600 dark:text-gray-400 border border-gray-100 dark:border-gray-700">
                           <FileText size={15} className="text-violet-400" /> Ver PDF SISBEN
                         </a>
-                        <a href={selected.cedula_url} target="_blank" rel="noreferrer"
+                        <a data-cy="doc-cedula" href={selected.cedula_url} target="_blank" rel="noreferrer"
                           className="flex items-center gap-2 px-3 py-2 bg-gray-50 dark:bg-gray-800 rounded-xl hover:bg-violet-50 dark:hover:bg-violet-900/20 hover:text-violet-600 transition text-sm text-gray-600 dark:text-gray-400 border border-gray-100 dark:border-gray-700">
                           <FileText size={15} className="text-violet-400" /> Ver PDF Cédula
                         </a>
@@ -316,7 +317,7 @@ function SolicitudesPage() {
                           className="flex-1 flex items-center justify-center gap-2 py-2.5 border border-red-200 dark:border-red-900 text-red-500 rounded-xl text-sm font-semibold hover:bg-red-50 dark:hover:bg-red-900/20 transition">
                           <XCircle size={15} /> Rechazar
                         </button>
-                        <button onClick={handleAprobar}
+                        <button data-cy="aprobar" onClick={handleAprobar}
                           className="flex-1 flex items-center justify-center gap-2 py-2.5 bg-gradient-to-r from-violet-600 to-purple-500 text-white rounded-xl text-sm font-semibold hover:opacity-90 transition">
                           <CheckCircle size={15} /> Aprobar
                         </button>
@@ -351,7 +352,7 @@ function SolicitudesPage() {
                 className="flex-1 py-2.5 rounded-xl border border-gray-200 dark:border-gray-700 text-sm font-semibold text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-800 transition">
                 Cancelar
               </button>
-              <button onClick={confirmModal.onConfirm}
+              <button data-cy="confirmar-modal" onClick={confirmModal.onConfirm}
                 className={`flex-1 py-2.5 rounded-xl text-sm font-semibold text-white transition ${
                   confirmModal.type === 'aprobar'
                     ? 'bg-gradient-to-r from-violet-600 to-purple-500 hover:opacity-90'
@@ -373,7 +374,7 @@ function SolicitudesPage() {
             </div>
             <div className="text-center">
               <h3 className="text-base font-bold text-gray-800 dark:text-gray-200 mb-1">{errorModal.title}</h3>
-              <p className="text-sm text-gray-500 dark:text-gray-400">{errorModal.message}</p>
+              <p data-cy="error-modal" className="text-sm text-gray-500 dark:text-gray-400">{errorModal.message}</p>
             </div>
             <button onClick={() => setErrorModal(null)}
               className="w-full py-2.5 rounded-xl bg-red-500 hover:bg-red-600 text-white text-sm font-semibold transition">

@@ -45,6 +45,7 @@ function LoginForm() {
             <Mail size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-violet-400" />
             <input
               type="email"
+              data-cy="admin-usuario"
               value={adminUser}
               onChange={e => setAdminUser(e.target.value)}
               placeholder="Ingrese su Correo"
@@ -59,6 +60,7 @@ function LoginForm() {
             <Lock size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-violet-400" />
             <input
               type={showPassword ? 'text' : 'password'}
+              data-cy="admin-password"
               value={adminPassword}
               onChange={e => setAdminPassword(e.target.value)}
               placeholder="••••••••••"
@@ -73,7 +75,7 @@ function LoginForm() {
 
         {adminError && <p className="text-red-400 text-xs text-center">{adminError}</p>}
 
-        <button type="button" onClick={handleAdminLogin} disabled={adminLoading}
+        <button type="button" data-cy="admin-login" onClick={handleAdminLogin} disabled={adminLoading}
           className="w-full bg-violet-600 hover:bg-violet-700 text-white py-2.5 rounded-xl font-semibold transition shadow-sm disabled:opacity-60 flex items-center justify-center gap-2">
           <LogIn size={17} />
           {adminLoading ? 'Iniciando...' : 'Iniciar sesión'}
@@ -87,7 +89,7 @@ function LoginForm() {
 
         <p className="text-center text-sm text-gray-400">
           ¿Eres estudiante?{' '}
-          <button type="button" onClick={() => { setIsStudent(true); setAdminUser(''); setAdminPassword(''); setAdminError('') }}
+          <button type="button" data-cy="ir-estudiante" onClick={() => { setIsStudent(true); setAdminUser(''); setAdminPassword(''); setAdminError('') }}
             className="text-violet-600 font-semibold hover:underline">
             Ingresa aquí
           </button>
@@ -110,6 +112,7 @@ function LoginForm() {
             <Mail size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-violet-400" />
             <input
               type="text"
+              data-cy="estudiante-usuario"
               value={studentUser}
               onChange={e => setStudentUser(e.target.value)}
               placeholder="Ingrese Usuario"
@@ -124,6 +127,7 @@ function LoginForm() {
             <Lock size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-violet-400" />
             <input
               type={showStudentPassword ? 'text' : 'password'}
+              data-cy="estudiante-password"
               value={studentPassword}
               onChange={e => setStudentPassword(e.target.value)}
               placeholder="••••••••••"
@@ -138,7 +142,7 @@ function LoginForm() {
 
         {studentError && <p className="text-red-400 text-xs text-center">{studentError}</p>}
 
-        <button type="button" onClick={handleStudentLogin} disabled={studentLoading}
+        <button type="button" data-cy="estudiante-login" onClick={handleStudentLogin} disabled={studentLoading}
           className="w-full bg-violet-600 hover:bg-violet-700 text-white py-2.5 rounded-xl font-semibold transition shadow-sm disabled:opacity-60 flex items-center justify-center gap-2">
           <LogIn size={17} />
           {studentLoading ? 'Iniciando...' : 'Iniciar sesión'}

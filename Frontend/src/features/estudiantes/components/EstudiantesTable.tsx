@@ -69,7 +69,7 @@ function EstudiantesTable({ estudiantes, onEdit, onDelete, offset = 0 }: Props) 
                 <div className="flex items-center gap-2">
                   {est.nombres} {est.apellidos}
                   <button className="text-gray-300 hover:text-pink-500 transition-colors">
-                    <Pencil size={14} onClick={() => setEstudianteAEditar(est)} />
+                    <Pencil size={14} data-cy={`editar-${est.id_estudiante}`} onClick={() => setEstudianteAEditar(est)} />
                   </button>
                   <button
                     className="text-gray-300 hover:text-red-500 transition-colors"

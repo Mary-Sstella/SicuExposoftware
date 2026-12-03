@@ -64,7 +64,7 @@ function ResenasEstudiantePage() {
         <div className="p-4 md:p-6 flex flex-col md:flex-row gap-4 md:gap-5 items-start">
 
             {/* Reseñas públicas */}
-            <div className="flex-1 flex flex-col gap-4">
+            <div data-cy="resenas-publicas" className="flex-1 flex flex-col gap-4">
                 <div className="flex items-center gap-2">
                     <MessageCircle size={18} className="text-violet-500" />
                     <h2 className="text-sm font-bold text-gray-700 dark:text-gray-200">Reseñas del comedor</h2>
@@ -103,7 +103,7 @@ function ResenasEstudiantePage() {
             </div>
 
             {/* Mis reseñas */}
-            <div className="w-full md:w-72 md:flex-shrink-0 flex flex-col gap-3">
+            <div data-cy="mis-resenas" className="w-full md:w-72 md:flex-shrink-0 flex flex-col gap-3">
                 <button onClick={() => setModalOpen(true)}
                     className="w-full flex items-center justify-center gap-2 py-2.5 bg-gradient-to-r from-violet-600 to-purple-500 text-white rounded-xl text-sm font-semibold hover:opacity-90 transition">
                     <Plus size={16} /> Dejar reseña
@@ -142,7 +142,7 @@ function ResenasEstudiantePage() {
                             <p className="text-xs text-gray-500 dark:text-gray-400 mb-2">Calificación</p>
                             <div className="flex gap-1">
                                 {[1, 2, 3, 4, 5].map(i => (
-                                    <Star key={i} size={28} onClick={() => setCalificacion(i)}
+                                    <Star key={i} size={28} data-cy={`estrella-${i}`} onClick={() => setCalificacion(i)}
                                         className={`cursor-pointer transition-colors ${i <= calificacion ? 'text-violet-500 fill-violet-500' : 'text-gray-200 dark:text-gray-700 fill-gray-200 dark:fill-gray-700'}`}
                                     />
                                 ))}
@@ -152,14 +152,14 @@ function ResenasEstudiantePage() {
 
                         <div>
                             <p className="text-xs text-gray-500 dark:text-gray-400 mb-2">Comentario</p>
-                            <textarea value={texto} onChange={e => setTexto(e.target.value)}
+                            <textarea data-cy="texto-resena" value={texto} onChange={e => setTexto(e.target.value)}
                                 placeholder="Cuéntanos tu experiencia en el comedor..."
                                 rows={4}
                                 className="w-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 rounded-xl px-3 py-2 text-sm text-gray-700 dark:text-gray-200 placeholder-gray-400 dark:placeholder-gray-600 resize-none focus:outline-none focus:ring-2 focus:ring-violet-300"
                             />
                         </div>
 
-                        <button onClick={handleEnviar}
+                        <button data-cy="enviar-resena" onClick={handleEnviar}
                             disabled={calificacion === 0 || texto.trim() === '' || enviando}
                             className="w-full py-2.5 bg-gradient-to-r from-violet-600 to-purple-500 text-white rounded-xl text-sm font-semibold hover:opacity-90 transition disabled:opacity-50">
                             {enviando ? 'Enviando...' : 'Enviar reseña'}

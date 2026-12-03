@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SICU – Pruebas de integración</title>
+<style>
+  :root { --verde:#15803d; --rojo:#b91c1c; --ambar:#b45309; --gris:#6b7280; --morado:#6d28d9; --borde:#e5e7eb }
+  * { box-sizing: border-box }
+  body { margin:0; font:15px/1.45 system-ui, sans-serif; background:#f5f5f9; color:#111827 }
+  main { max-width:1050px; margin:auto; padding:20px }
+  h1 { margin:0 0 4px; font-size:24px } h2 { margin:28px 0 10px; font-size:18px }
+  button, select { font:inherit; border-radius:8px; border:1px solid var(--borde); background:#fff; padding:7px 14px }
+  button { cursor:pointer } button.principal { background:var(--morado); border-color:var(--morado); color:#fff; font-weight:600 }
+  button:disabled { opacity:.45; cursor:default }
+  .barra { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:14px 0 }
+  .cifras { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px }
+  .cifra { background:#fff; border:1px solid var(--borde); border-radius:12px; padding:12px 16px }
+  .cifra b { display:block; font-size:28px }
+  .spec { background:#fff; border:1px solid var(--borde); border-left:6px solid var(--gris); border-radius:12px; margin-bottom:10px }
+  .spec.pasa { border-left-color:var(--verde) } .spec.falla { border-left-color:var(--rojo) } .spec.activo { border-left-color:var(--ambar) }
+  .cab { display:flex; gap:10px; align-items:center; padding:12px 16px; flex-wrap:wrap }
+  .cab strong { flex:1; min-width:200px }
+  .meta { color:var(--gris); font-size:13px }
+  details { border-top:1px solid var(--borde) }
+  summary { cursor:pointer; padding:9px 16px; display:flex; gap:10px; align-items:center }
+  summary span:nth-child(2) { flex:1 }
+  .et { font-size:12px; font-weight:700; border-radius:20px; padding:2px 10px; color:#fff; background:var(--gris); white-space:nowrap }
+  .et.pasa { background:var(--verde) } .et.falla { background:var(--rojo) } .et.activo { background:var(--ambar) }
+  .detalle { padding:0 16px 14px 24px }
+  .detalle h4 { margin:12px 0 4px; font-size:12px; text-transform:uppercase; color:var(--gris) }
+  .detalle p { margin:0 }
+  pre { background:#111827; color:#e5e7eb; padding:12px; border-radius:8px; overflow:auto; max-height:300px; font-size:12px; white-space:pre-wrap; word-break:break-word }
+  pre.error { background:#fef2f2; color:var(--rojo) }
+  img, video { max-width:100%; border:1px solid var(--borde); border-radius:8px; margin-top:6px }
+  #registro { background:#fff; border:1px solid var(--borde); border-radius:12px; margin-top:12px }
+  #registro pre { margin:0 12px 12px }
+</style>
+</head>
+<body>
+<main>
+  <h1>SICU – Pruebas de integración</h1>
+  <div class="meta">Entorno local aislado (base de datos en Docker). Docker Desktop debe estar abierto.</div>
+  <div class="barra">
+    <button class="principal" data-grupo="">▶ Ejecutar todas</button>
+    <button data-grupo="incremental/">▶ Solo incrementales</button>
+    <button data-grupo="hilos/">▶ Solo hilos</button>
+    <button id="detener">■ Detener</button>
+  </div>
+  <div class="cifras" id="cifras"></div>
+  <details id="registro"><summary><span></span><span id="aviso">Registro de la ejecución (terminal)</span></summary><pre id="log">Sin ejecuciones en esta sesión.</pre></details>
+  <div id="lista"></div>
+</main>
+<script>
+const $ = (s) => document.querySelector(s)
+const esc = (v) => String(v ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+const url = (r) => r.split('/').map(encodeURIComponent).join('/')
+const seg = (ms) => ms == null ? '' : (ms / 1000).toFixed(1) + ' s'
+const abiertos = new Set()
+let datos, previo = ''
+
+const bloque = (titulo, texto) => texto ? `<h4>${titulo}</h4><p>${esc(texto)}</p>` : ''
+const detalle = (clave, cabecera, cuerpo) => `<details data-k="${esc(clave)}" ${abiertos.has(clave) ? 'open' : ''}><summary>${cabecera}</summary><div class="detalle">${cuerpo}</div></details>`
+
+function pintarSpec(s, activa) {
+  const fallan = s.casos.filter((c) => c.estado === 'falla').length
+  const pasan = s.casos.filter((c) => c.estado === 'pasa').length
+  const clase = s.fase ? 'activo' : fallan ? 'falla' : s.fecha ? 'pasa' : ''
+  const texto = s.fase || (s.fecha ? `${pasan} pasan · ${fallan} fallan` : 'sin ejecutar')
+  const casos = s.casos.map((c) => detalle(c.id || s.nombre + c.nombre,
+    `<span class="et ${c.estado || ''}">${c.estado ? c.estado.toUpperCase() : 'PENDIENTE'}</span><span><b>${esc(c.id)}</b> ${esc(c.nombre)}</span><span class="meta">${seg(c.ms)}</span>`,
+    bloque('Integración', c.integracion) + bloque('Qué se hizo', c.efectuado) + bloque('Resultado esperado', c.esperado) + bloque('Nota', c.nota)
+    + (c.error ? `<h4>Por qué falló</h4><pre class="error">${esc(c.error)}</pre>` : '')
+    + (c.estado && c.observado ? `<h4>Lo observado</h4><pre>${esc(JSON.stringify(c.observado, null, 2))}</pre>` : '')
+    + (c.estado && c.capturas.length ? '<h4>Capturas</h4>' + c.capturas.map((f) => `<a href="${url(f)}" target="_blank"><img loading="lazy" src="${url(f)}" alt="Captura de ${esc(c.id)}"></a>`).join('') : '')
+  )).join('')
+  return `<section class="spec ${clase}">
+    <div class="cab"><strong>${esc(s.nombre.replace('.cy.js', ''))}</strong><span class="et ${clase}">${esc(texto)}</span>
+      <span class="meta">${s.fecha ? new Date(s.fecha).toLocaleString('es-CO') + ' · ' + seg(s.ms) : ''}</span>
+      <button data-spec="${esc(s.archivo)}" ${activa ? 'disabled' : ''}>▶ Ejecutar</button></div>
+    ${casos}
+    ${s.video ? detalle('v' + s.nombre, '<span>🎬</span><span>Video de la ejecución</span>', `<video controls preload="none" src="${url(s.video)}?t=${Date.parse(s.fecha)}"></video>`) : ''}
+  </section>`
+}
+
+function pintar() {
+  const { specs, corrida } = datos
+  const activa = !!corrida?.activa
+  document.querySelectorAll('[data-grupo]').forEach((b) => b.disabled = activa)
+  $('#detener').disabled = !activa
+  if (corrida) {
+    const log = $('#log'), alFinal = log.scrollTop + log.clientHeight >= log.scrollHeight - 5
+    log.textContent = corrida.log || 'Preparando el entorno (base de datos y compilación)…'
+    if (alFinal) log.scrollTop = log.scrollHeight
+    $('#aviso').textContent = activa ? `⏳ Ejecutando ${corrida.actual || '(preparando entorno)'} — ver registro`
+      : corrida.detenida ? '■ Ejecución detenida — ver registro'
+      : corrida.codigo ? '⚠ La ejecución terminó con un error — abre el registro' : '✔ Ejecución terminada — ver registro'
+  }
+  const firma = JSON.stringify([specs, activa])
+  if (firma === previo) return // no repintar: conserva el video en reproducción
+  previo = firma
+  const todos = specs.flatMap((s) => s.casos)
+  const n = (e) => todos.filter((c) => c.estado === e).length
+  const hechas = n('pasa') + n('falla')
+  $('#cifras').innerHTML = [['Casos', todos.length, ''], ['Pasaron', n('pasa'), '--verde'], ['Fallaron', n('falla'), '--rojo'],
+    ['Sin ejecutar', todos.length - hechas - n('omitida'), '--gris'], ['Éxito de lo ejecutado', hechas ? Math.round(n('pasa') * 100 / hechas) + ' %' : '—', '--morado']]
+    .map(([t, v, c]) => `<div class="cifra">${t}<b style="color:var(${c})">${v}</b></div>`).join('')
+  $('#lista').innerHTML = [['incremental/', 'Integración incremental (Bottom-Up)'], ['hilos/', 'Integración por hilos']]
+    .map(([p, t]) => `<h2>${t}</h2>` + specs.filter((s) => s.archivo.startsWith(p)).map((s) => pintarSpec(s, activa)).join('')).join('')
+}
+
+async function actualizar() {
+  try { datos = await (await fetch('/estado')).json(); pintar() }
+  catch { $('#aviso').textContent = '⚠ El panel está cerrado: vuelve a ejecutar panel.mjs' }
+}
+
+async function post(ruta) {
+  const r = await fetch(ruta, { method: 'POST', headers: { 'x-panel': '1' } })
+  if (!r.ok) alert((await r.json().catch(() => ({}))).msg || 'No se pudo completar la acción')
+  actualizar()
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button')
+  if (!b) return
+  if (b.id === 'detener') return post('/detener')
+  const specs = b.dataset.spec ? [b.dataset.spec] : datos.specs.map((s) => s.archivo).filter((a) => a.startsWith(b.dataset.grupo))
+  // Ejecutar todas borra el reporte anterior
+  if (b.dataset.grupo === '' && !confirm('Se borrarán los resultados anteriores y se ejecutarán todas las pruebas (varios minutos). ¿Continuar?')) return
+  post(`/ejecutar?specs=${encodeURIComponent(specs.join(','))}`)
+})
+document.addEventListener('toggle', (e) => { const k = e.target.dataset?.k; if (k) abiertos[e.target.open ? 'add' : 'delete'](k) }, true)
+
+actualizar()
+setInterval(actualizar, 2000)
+</script>
+</body>
+</html>

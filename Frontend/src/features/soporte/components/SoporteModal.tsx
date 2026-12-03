@@ -53,6 +53,7 @@ function SoporteModal() {
     return (
         <>
             <button
+                data-cy="btn-soporte"
                 onClick={() => setOpen(true)}
                 className="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-gradient-to-br from-violet-500 to-purple-400 text-white shadow-lg hover:shadow-xl hover:scale-105 transition-all flex items-center justify-center"
                 title="Soporte"
@@ -145,7 +146,7 @@ function SoporteModal() {
                                 </div>
 
                                 {error && (
-                                    <div className="flex items-center gap-2 px-3 py-2 bg-red-50 rounded-xl text-xs text-red-500">
+                                    <div data-cy="soporte-error" className="flex items-center gap-2 px-3 py-2 bg-red-50 rounded-xl text-xs text-red-500">
                                         <AlertCircle size={13} /> {error}
                                     </div>
                                 )}
@@ -155,7 +156,7 @@ function SoporteModal() {
                                         className="flex-1 py-2.5 border border-gray-200 text-gray-500 rounded-xl text-sm font-semibold hover:bg-gray-50 transition disabled:opacity-50">
                                         Cancelar
                                     </button>
-                                    <button onClick={handleSubmit}
+                                    <button data-cy="enviar-ticket" onClick={handleSubmit}
                                         disabled={!nombre.trim() || !correo.trim() || !asunto.trim() || !descripcion.trim() || enviando}
                                         className="flex-1 py-2.5 bg-gradient-to-br from-violet-500 to-purple-400 text-white rounded-xl text-sm font-semibold hover:opacity-90 transition disabled:opacity-40 disabled:cursor-not-allowed flex items-center justify-center gap-2">
                                         {enviando ? <><Loader2 size={15} className="animate-spin" /> Enviando...</> : 'Enviar ticket'}

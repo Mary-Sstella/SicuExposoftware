@@ -52,7 +52,7 @@ function SoporteTab() {
             {!loading && tickets.length > 0 && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                     {tickets.map(t => (
-                        <div key={t.id_soporte}
+                        <div key={t.id_soporte} data-cy={`ticket-${t.id_soporte}`}
                             className={`rounded-2xl border shadow-sm p-4 flex flex-col gap-3 ${CARD_BG[t.estado] ?? 'bg-white dark:bg-gray-900 border-gray-100 dark:border-gray-800'}`}>
 
                             <div className="flex items-center justify-between">
@@ -60,7 +60,7 @@ function SoporteTab() {
                                     {ESTADO_LABEL[t.estado]}
                                 </span>
                                 <div className="flex items-center gap-1.5">
-                                    {t.archivo_url && <Paperclip size={13} className="text-gray-400" />}
+                                    {t.archivo_url && <Paperclip size={13} data-cy="ticket-adjunto" className="text-gray-400" />}
                                     {t.estado !== 'RESUELTO' && (
                                         <button
                                             onClick={() => setSelected(t.id_soporte)}

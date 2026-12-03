@@ -47,7 +47,7 @@ function HacerReserva() {
     <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-md rounded-2xl p-3 flex flex-col gap-2">
         <div className="flex items-center gap-2">
             <CalendarCheck size={18} className="text-violet-500" />
-            <h3 className="text-sm font-bold text-gray-700 dark:text-gray-200">Tu próxima reserva</h3>
+            <h3 data-cy="reserva-activa" className="text-sm font-bold text-gray-700 dark:text-gray-200">Tu próxima reserva</h3>
         </div>
         <div className="flex items-center gap-4">
             <div className="w-16 h-16 rounded-2xl bg-violet-100 flex items-center justify-center flex-shrink-0">
@@ -109,7 +109,7 @@ function HacerReserva() {
         <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-md rounded-2xl p-4 flex flex-col items-center gap-4 text-center">
             <CheckCircle2 size={40} className="text-green-500" />
             <div>
-                <p className="text-sm font-bold text-gray-800">¡Reserva confirmada!</p>
+                <p data-cy="reserva-confirmada" className="text-sm font-bold text-gray-800">¡Reserva confirmada!</p>
                 <p className="text-xs text-gray-400 capitalize">{formatFecha(reservaCreada.fecha)}</p>
             </div>
             <div className="w-24 h-24 rounded-2xl bg-violet-100 flex items-center justify-center">
@@ -160,6 +160,7 @@ function HacerReserva() {
                     <p className="text-xs text-gray-400 dark:text-gray-500 mb-1">Selecciona una fecha (mínimo mañana, solo tus días)</p>
                     <input
                         type="date"
+                        data-cy="fecha-reserva"
                         min={manana()}
                         onChange={handleFecha}
                         className="w-full border border-gray-200 dark:border-gray-600 rounded-xl px-3 py-1.5 text-sm text-gray-700 dark:text-gray-200 bg-white dark:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-violet-300"
@@ -167,7 +168,7 @@ function HacerReserva() {
                 </div>
 
                 {error && (
-                    <div className="flex items-center gap-2 text-red-500 text-xs">
+                    <div data-cy="error-reserva" className="flex items-center gap-2 text-red-500 text-xs">
                         <AlertCircle size={14} />
                         <span>{error}</span>
                     </div>
@@ -179,7 +180,7 @@ function HacerReserva() {
     return (
         <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 shadow-md rounded-2xl p-3 flex flex-col gap-2">
             <div className="flex items-center gap-2">
-                <button onClick={volver} className="text-gray-400 hover:text-gray-600">
+                <button data-cy="volver" onClick={volver} className="text-gray-400 hover:text-gray-600">
                     <ChevronLeft size={18} />
                 </button>
                 <h3 className="text-sm font-bold text-gray-700 dark:text-gray-200 capitalize">{formatFecha(fechaSeleccionada)}</h3>
@@ -191,6 +192,7 @@ function HacerReserva() {
                 {disponibilidad.map((rango) => (
                     <div
                         key={rango.id_configuracion}
+                        data-cy={`rango-${rango.id_configuracion}`}
                         onClick={() => rango.disponible && !loadingConfirmar && confirmar(rango.id_configuracion)}
                         className={`flex items-center justify-between px-4 py-3 rounded-xl border transition-all ${
                             rango.disponible
@@ -215,7 +217,7 @@ function HacerReserva() {
             {loadingConfirmar && <p className="text-xs text-violet-500 text-center">Asignando turno...</p>}
 
             {error && (
-                <div className="flex items-center gap-2 text-red-500 text-xs">
+                <div data-cy="error-reserva" className="flex items-center gap-2 text-red-500 text-xs">
                     <AlertCircle size={14} />
                     <span>{error}</span>
                 </div>

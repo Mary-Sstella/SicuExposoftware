@@ -63,6 +63,7 @@ function AsistenciaPage() {
           <label className="text-xs font-semibold text-gray-600 dark:text-gray-400 mb-1 block mt-3">Cédula del Estudiante</label>
           <input
             type="text"
+            data-cy="cedula-manual"
             placeholder="Ingrese la cédula..."
             value={cedula}
             onChange={(e) => setCedula(e.target.value)}
@@ -70,7 +71,7 @@ function AsistenciaPage() {
             className="w-full border border-gray-300 dark:border-gray-700 rounded-xl px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-violet-300 focus:border-violet-500 mb-3 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 dark:placeholder-gray-500"
           />
           {mensaje && (
-            <p className={`text-xs px-3 py-2 rounded-xl mb-2 ${
+            <p data-cy="mensaje-manual" className={`text-xs px-3 py-2 rounded-xl mb-2 ${
               mensaje.tipo === 'ok'
                 ? 'bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400'
                 : 'bg-red-50 dark:bg-red-900/30 text-red-500 dark:text-red-400'

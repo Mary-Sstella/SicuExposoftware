@@ -172,7 +172,7 @@ function EditarEstModal({ estudiante, onClose, onSuccess }: Props) {
             <label className="text-xs font-semibold text-gray-600 mb-2 block">Días de almuerzo</label>
             <div className="flex gap-2">
               {diasSemana.map(({ key, label }) => (
-                <button type="button" key={key} onClick={() => handleDia(key)}
+                <button type="button" key={key} data-cy={`dia-${key}`} onClick={() => handleDia(key)}
                   className={`flex-1 py-2 rounded-xl text-xs font-semibold transition-colors ${
                     dias[key as keyof typeof dias]
                       ? 'bg-pink-500 text-white'
@@ -191,7 +191,7 @@ function EditarEstModal({ estudiante, onClose, onSuccess }: Props) {
               className="flex-1 py-2 rounded-xl border border-gray-200 text-sm font-semibold text-gray-500 hover:bg-gray-50 transition-colors">
               Cancelar
             </button>
-            <button type="submit" disabled={loading}
+            <button type="submit" data-cy="guardar-estudiante" disabled={loading}
               className="flex-1 py-2 rounded-xl bg-gradient-to-br from-pink-500 via-pink-400 to-orange-400 text-white text-sm font-semibold hover:opacity-90 transition-opacity disabled:opacity-60">
               {loading ? 'Guardando...' : 'Guardar cambios'}
             </button>

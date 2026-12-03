@@ -108,7 +108,7 @@ function ResenasPage() {
                     {!loading && resenas.length > 0 && (
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
                             {resenas.map(r => (
-                                <div key={r.id_rese_a} className="bg-white dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-sm p-4 flex flex-col gap-3">
+                                <div key={r.id_rese_a} data-cy={`resena-${r.id_rese_a}`} className="bg-white dark:bg-gray-900 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-sm p-4 flex flex-col gap-3">
                                     <div className="flex items-center gap-3">
                                         <div className="w-10 h-10 rounded-full bg-violet-100 dark:bg-violet-900/30 flex items-center justify-center flex-shrink-0">
                                             <span className="text-sm font-bold text-violet-600 dark:text-violet-400">
