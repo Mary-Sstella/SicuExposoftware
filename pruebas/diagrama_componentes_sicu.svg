@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="940" viewBox="0 0 1800 940" font-family="Arial, Helvetica, sans-serif" fill="#111">
+<rect width="1800" height="940" fill="#fff"/>
+<text x="900" y="46" font-size="36" text-anchor="middle" font-weight="700">DIAGRAMA DE COMPONENTES — SICU</text>
+<text x="900" y="82" font-size="22" text-anchor="middle">Sistema de Información para el Comedor Universitario</text>
+<rect x="230" y="190" width="1540" height="700" rx="22" fill="none" stroke="#222" stroke-width="2" stroke-dasharray="9 7"/>
+<path d="M 230 142 H 400 L 428 168 V 190 H 230 Z" fill="#efe9fb" stroke="#222" stroke-width="2"/>
+<text x="329" y="163" font-size="16" text-anchor="middle">«package»</text>
+<text x="329" y="181" font-size="18" text-anchor="middle" font-weight="700">SICU</text>
+<rect x="330" y="240" width="350" height="290" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="628" y="254" width="34" height="26" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="620" y="259" width="16" height="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="620" y="269" width="16" height="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="443" y="254" width="124" height="24" rx="6" fill="#efe9fb"/>
+<text x="505" y="272" font-size="16" text-anchor="middle">«component»</text>
+<text x="505" y="306" font-size="21" text-anchor="middle" font-weight="700">Frontend SICU</text>
+<circle cx="364" cy="335" r="3" fill="#222"/>
+<text x="378" y="340" font-size="17" text-anchor="start">Interfaz de usuario</text>
+<circle cx="364" cy="363" r="3" fill="#222"/>
+<text x="378" y="368" font-size="17" text-anchor="start">Inscripción y solicitudes</text>
+<circle cx="364" cy="391" r="3" fill="#222"/>
+<text x="378" y="396" font-size="17" text-anchor="start">Reservas y turnos</text>
+<circle cx="364" cy="419" r="3" fill="#222"/>
+<text x="378" y="424" font-size="17" text-anchor="start">Pagos y comprobantes</text>
+<circle cx="364" cy="447" r="3" fill="#222"/>
+<text x="378" y="452" font-size="17" text-anchor="start">Asistencia, reportes y reseñas</text>
+<circle cx="364" cy="475" r="3" fill="#222"/>
+<text x="378" y="480" font-size="17" text-anchor="start">Notificaciones</text>
+<rect x="840" y="240" width="350" height="290" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1138" y="254" width="34" height="26" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1130" y="259" width="16" height="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1130" y="269" width="16" height="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="953" y="254" width="124" height="24" rx="6" fill="#efe9fb"/>
+<text x="1015" y="272" font-size="16" text-anchor="middle">«component»</text>
+<text x="1015" y="306" font-size="21" text-anchor="middle" font-weight="700">API REST SICU</text>
+<circle cx="874" cy="335" r="3" fill="#222"/>
+<text x="888" y="340" font-size="17" text-anchor="start">Endpoints REST (/sicu/*)</text>
+<circle cx="874" cy="363" r="3" fill="#222"/>
+<text x="888" y="368" font-size="17" text-anchor="start">Autenticación (JWT) y roles</text>
+<circle cx="874" cy="391" r="3" fill="#222"/>
+<text x="888" y="396" font-size="17" text-anchor="start">Validaciones</text>
+<circle cx="874" cy="419" r="3" fill="#222"/>
+<text x="888" y="424" font-size="17" text-anchor="start">Lógica de negocio</text>
+<circle cx="874" cy="447" r="3" fill="#222"/>
+<text x="888" y="452" font-size="17" text-anchor="start">Tareas programadas</text>
+<rect x="1350" y="240" width="390" height="290" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1688" y="254" width="34" height="26" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1680" y="259" width="16" height="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1680" y="269" width="16" height="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1483" y="254" width="124" height="24" rx="6" fill="#efe9fb"/>
+<text x="1545" y="272" font-size="16" text-anchor="middle">«component»</text>
+<text x="1545" y="306" font-size="21" text-anchor="middle" font-weight="700">Base de Datos SICU</text>
+<circle cx="1384" cy="335" r="3" fill="#222"/>
+<text x="1398" y="340" font-size="17" text-anchor="start">Usuarios y estudiantes</text>
+<circle cx="1384" cy="363" r="3" fill="#222"/>
+<text x="1398" y="368" font-size="17" text-anchor="start">Inscripciones y pagos</text>
+<circle cx="1384" cy="391" r="3" fill="#222"/>
+<text x="1398" y="396" font-size="17" text-anchor="start">Reservas y turnos</text>
+<circle cx="1384" cy="419" r="3" fill="#222"/>
+<text x="1398" y="424" font-size="17" text-anchor="start">Menú, soporte y reseñas</text>
+<circle cx="1384" cy="447" r="3" fill="#222"/>
+<text x="1398" y="452" font-size="17" text-anchor="start">Notificaciones</text>
+<rect x="790" y="650" width="450" height="190" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1188" y="664" width="34" height="26" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1180" y="669" width="16" height="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1180" y="679" width="16" height="7" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="953" y="664" width="124" height="24" rx="6" fill="#efe9fb"/>
+<text x="1015" y="682" font-size="16" text-anchor="middle">«component»</text>
+<text x="1015" y="716" font-size="21" text-anchor="middle" font-weight="700">Almacenamiento de Comprobantes</text>
+<circle cx="824" cy="745" r="3" fill="#222"/>
+<text x="838" y="750" font-size="17" text-anchor="start">Gestión de archivos</text>
+<circle cx="824" cy="773" r="3" fill="#222"/>
+<text x="838" y="778" font-size="17" text-anchor="start">Comprobantes de pago y documentos</text>
+<circle cx="824" cy="801" r="3" fill="#222"/>
+<text x="838" y="806" font-size="17" text-anchor="start">Generación y consulta de URL</text>
+<rect x="320" y="375" width="20" height="20" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="670" y="375" width="20" height="20" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="830" y="375" width="20" height="20" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1180" y="375" width="20" height="20" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1340" y="375" width="20" height="20" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1005" y="520" width="20" height="20" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="1005" y="640" width="20" height="20" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="90" cy="322" r="24" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="90" y1="346" x2="90" y2="412" stroke="#222" stroke-width="2"/>
+<line x1="50" y1="372" x2="130" y2="372" stroke="#222" stroke-width="2"/>
+<line x1="90" y1="412" x2="55" y2="456" stroke="#222" stroke-width="2"/>
+<line x1="90" y1="412" x2="125" y2="456" stroke="#222" stroke-width="2"/>
+<line x1="130" y1="385" x2="130" y2="385" stroke="#222" stroke-width="2"/>
+<text x="90" y="492" font-size="16" text-anchor="middle">«actor»</text>
+<text x="90" y="514" font-size="18" text-anchor="middle" font-weight="700">Usuario SICU</text>
+<text x="90" y="536" font-size="16" text-anchor="middle">(Estudiante /</text>
+<text x="90" y="556" font-size="16" text-anchor="middle">Administrador)</text>
+<line x1="130" y1="385" x2="142" y2="385" stroke="#222" stroke-width="2"/>
+<circle cx="282" cy="385" r="11" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="142" y1="385" x2="261" y2="385" stroke="#222" stroke-width="2"/>
+<path d="M 282 364 A 21 21 0 0 0 282 406" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="293" y1="385" x2="320" y2="385" stroke="#222" stroke-width="2"/>
+<text x="282" y="437" font-size="16" text-anchor="middle">InterfazWeb</text>
+<text x="282" y="457" font-size="16" text-anchor="middle">(HTTPS)</text>
+<circle cx="760" cy="385" r="11" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="690" y1="385" x2="739" y2="385" stroke="#222" stroke-width="2"/>
+<path d="M 760 364 A 21 21 0 0 0 760 406" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="771" y1="385" x2="830" y2="385" stroke="#222" stroke-width="2"/>
+<text x="760" y="437" font-size="16" text-anchor="middle">IApiSICU</text>
+<text x="760" y="457" font-size="16" text-anchor="middle">(REST/JSON)</text>
+<circle cx="1270" cy="385" r="11" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="1200" y1="385" x2="1249" y2="385" stroke="#222" stroke-width="2"/>
+<path d="M 1270 364 A 21 21 0 0 0 1270 406" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="1281" y1="385" x2="1340" y2="385" stroke="#222" stroke-width="2"/>
+<text x="1270" y="437" font-size="16" text-anchor="middle">IAccesoDatos</text>
+<text x="1270" y="457" font-size="16" text-anchor="middle">(SQL)</text>
+<circle cx="1015" cy="610" r="11" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M 994 595 A 21 21 0 0 1 1036 595" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="1015" y1="540" x2="1015" y2="574" stroke="#222" stroke-width="2"/>
+<line x1="1015" y1="621" x2="1015" y2="640" stroke="#222" stroke-width="2"/>
+<text x="1066" y="596" font-size="16" text-anchor="start">IStorage</text>
+<text x="1066" y="616" font-size="16" text-anchor="start">(Archivos)</text>
+<rect x="1380" y="650" width="360" height="190" rx="18" fill="#fff" stroke="#222" stroke-width="2"/>
+<text x="1560" y="690" font-size="22" text-anchor="middle" font-weight="700">Tecnologías</text>
+<text x="1405" y="735" font-size="17" text-anchor="start">Frontend: React 19 + TypeScript + Vite</text>
+<text x="1405" y="769" font-size="17" text-anchor="start">Backend: Node.js 22 + Express 5</text>
+<text x="1405" y="803" font-size="17" text-anchor="start">Base de datos: PostgreSQL</text>
+</svg>

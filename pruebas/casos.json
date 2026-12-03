@@ -1,0 +1,4094 @@
+[
+  {
+    "id": "CP-01",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 42, 60",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 42, 60] Todos los campos con valores válidos (carrera = Licenciatura en Educación Física, Recreación y Deportes).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458401",
+        "descripcion": "1067458401"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Licenciatura en Educación Física, Recreación y Deportes",
+        "descripcion": "Licenciatura en Educación Física, Recreación y Deportes"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-02",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 26, 31, 34, 38, 43, 61",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 26, 31, 34, 38, 43, 61] Todos los campos con valores válidos (carrera = Licenciatura en Ciencias Naturales y Educación Ambiental).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458402",
+        "descripcion": "1067458402"
+      },
+      "genero": {
+        "valor": "Femenino",
+        "descripcion": "Femenino"
+      },
+      "carrera": {
+        "valor": "Licenciatura en Ciencias Naturales y Educación Ambiental",
+        "descripcion": "Licenciatura en Ciencias Naturales y Educación Ambiental"
+      },
+      "correo_institucional": {
+        "valor": "est2@unicesar.edu.co",
+        "descripcion": "est2@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est2@gmail.com",
+        "descripcion": "est2@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Bicicleta",
+        "descripcion": "Bicicleta"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Mar",
+        "descripcion": "Mar"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-03",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 27, 31, 34, 39, 44, 62",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 27, 31, 34, 39, 44, 62] Todos los campos con valores válidos (carrera = Licenciatura en Lengua Castellana e Inglés).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458403",
+        "descripcion": "1067458403"
+      },
+      "genero": {
+        "valor": "Otro",
+        "descripcion": "Otro"
+      },
+      "carrera": {
+        "valor": "Licenciatura en Lengua Castellana e Inglés",
+        "descripcion": "Licenciatura en Lengua Castellana e Inglés"
+      },
+      "correo_institucional": {
+        "valor": "est3@unicesar.edu.co",
+        "descripcion": "est3@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est3@gmail.com",
+        "descripcion": "est3@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Moto",
+        "descripcion": "Moto"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Mié",
+        "descripcion": "Mié"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-04",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 28, 31, 34, 40, 45, 63",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 28, 31, 34, 40, 45, 63] Todos los campos con valores válidos (carrera = Licenciatura en Arte y Folklore).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458404",
+        "descripcion": "1067458404"
+      },
+      "genero": {
+        "valor": "Prefiero no decirlo",
+        "descripcion": "Prefiero no decirlo"
+      },
+      "carrera": {
+        "valor": "Licenciatura en Arte y Folklore",
+        "descripcion": "Licenciatura en Arte y Folklore"
+      },
+      "correo_institucional": {
+        "valor": "est4@unicesar.edu.co",
+        "descripcion": "est4@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est4@gmail.com",
+        "descripcion": "est4@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Bus",
+        "descripcion": "Bus"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Jue",
+        "descripcion": "Jue"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-05",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 29, 31, 34, 37, 46, 64",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 29, 31, 34, 37, 46, 64] Todos los campos con valores válidos (carrera = Administración de Empresas).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458405",
+        "descripcion": "1067458405"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Administración de Empresas",
+        "descripcion": "Administración de Empresas"
+      },
+      "correo_institucional": {
+        "valor": "est5@unicesar.edu.co",
+        "descripcion": "est5@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est5@gmail.com",
+        "descripcion": "est5@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Carro",
+        "descripcion": "Carro"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Vie",
+        "descripcion": "Vie"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-06",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 38, 47, 60",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 38, 47, 60] Todos los campos con valores válidos (carrera = Administración de Empresas Turísticas y Hoteleras).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458406",
+        "descripcion": "1067458406"
+      },
+      "genero": {
+        "valor": "Femenino",
+        "descripcion": "Femenino"
+      },
+      "carrera": {
+        "valor": "Administración de Empresas Turísticas y Hoteleras",
+        "descripcion": "Administración de Empresas Turísticas y Hoteleras"
+      },
+      "correo_institucional": {
+        "valor": "est6@unicesar.edu.co",
+        "descripcion": "est6@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est6@gmail.com",
+        "descripcion": "est6@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-07",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 26, 31, 34, 39, 48, 61",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 26, 31, 34, 39, 48, 61] Todos los campos con valores válidos (carrera = Comercio Internacional).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458407",
+        "descripcion": "1067458407"
+      },
+      "genero": {
+        "valor": "Otro",
+        "descripcion": "Otro"
+      },
+      "carrera": {
+        "valor": "Comercio Internacional",
+        "descripcion": "Comercio Internacional"
+      },
+      "correo_institucional": {
+        "valor": "est7@unicesar.edu.co",
+        "descripcion": "est7@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est7@gmail.com",
+        "descripcion": "est7@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Bicicleta",
+        "descripcion": "Bicicleta"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Mar",
+        "descripcion": "Mar"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-08",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 27, 31, 34, 40, 49, 62",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 27, 31, 34, 40, 49, 62] Todos los campos con valores válidos (carrera = Contaduría Pública).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458408",
+        "descripcion": "1067458408"
+      },
+      "genero": {
+        "valor": "Prefiero no decirlo",
+        "descripcion": "Prefiero no decirlo"
+      },
+      "carrera": {
+        "valor": "Contaduría Pública",
+        "descripcion": "Contaduría Pública"
+      },
+      "correo_institucional": {
+        "valor": "est8@unicesar.edu.co",
+        "descripcion": "est8@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est8@gmail.com",
+        "descripcion": "est8@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Moto",
+        "descripcion": "Moto"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Mié",
+        "descripcion": "Mié"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-09",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 28, 31, 34, 37, 50, 63",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 28, 31, 34, 37, 50, 63] Todos los campos con valores válidos (carrera = Economía).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458409",
+        "descripcion": "1067458409"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Economía",
+        "descripcion": "Economía"
+      },
+      "correo_institucional": {
+        "valor": "est9@unicesar.edu.co",
+        "descripcion": "est9@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est9@gmail.com",
+        "descripcion": "est9@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Bus",
+        "descripcion": "Bus"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Jue",
+        "descripcion": "Jue"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-10",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 29, 31, 34, 38, 51, 64",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 29, 31, 34, 38, 51, 64] Todos los campos con valores válidos (carrera = Ingeniería de Sistemas).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458410",
+        "descripcion": "1067458410"
+      },
+      "genero": {
+        "valor": "Femenino",
+        "descripcion": "Femenino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est10@unicesar.edu.co",
+        "descripcion": "est10@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est10@gmail.com",
+        "descripcion": "est10@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Carro",
+        "descripcion": "Carro"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Vie",
+        "descripcion": "Vie"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-11",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 39, 52, 60",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 39, 52, 60] Todos los campos con valores válidos (carrera = Ingeniería Agroindustrial).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458411",
+        "descripcion": "1067458411"
+      },
+      "genero": {
+        "valor": "Otro",
+        "descripcion": "Otro"
+      },
+      "carrera": {
+        "valor": "Ingeniería Agroindustrial",
+        "descripcion": "Ingeniería Agroindustrial"
+      },
+      "correo_institucional": {
+        "valor": "est11@unicesar.edu.co",
+        "descripcion": "est11@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est11@gmail.com",
+        "descripcion": "est11@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-12",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 26, 31, 34, 40, 53, 61",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 26, 31, 34, 40, 53, 61] Todos los campos con valores válidos (carrera = Ingeniería Ambiental y Sanitaria).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458412",
+        "descripcion": "1067458412"
+      },
+      "genero": {
+        "valor": "Prefiero no decirlo",
+        "descripcion": "Prefiero no decirlo"
+      },
+      "carrera": {
+        "valor": "Ingeniería Ambiental y Sanitaria",
+        "descripcion": "Ingeniería Ambiental y Sanitaria"
+      },
+      "correo_institucional": {
+        "valor": "est12@unicesar.edu.co",
+        "descripcion": "est12@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est12@gmail.com",
+        "descripcion": "est12@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Bicicleta",
+        "descripcion": "Bicicleta"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Mar",
+        "descripcion": "Mar"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-13",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 27, 31, 34, 37, 54, 62",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 27, 31, 34, 37, 54, 62] Todos los campos con valores válidos (carrera = Ingeniería Electrónica).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458413",
+        "descripcion": "1067458413"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería Electrónica",
+        "descripcion": "Ingeniería Electrónica"
+      },
+      "correo_institucional": {
+        "valor": "est13@unicesar.edu.co",
+        "descripcion": "est13@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est13@gmail.com",
+        "descripcion": "est13@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Moto",
+        "descripcion": "Moto"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Mié",
+        "descripcion": "Mié"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-14",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 28, 31, 34, 38, 55, 63",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 28, 31, 34, 38, 55, 63] Todos los campos con valores válidos (carrera = Enfermería).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458414",
+        "descripcion": "1067458414"
+      },
+      "genero": {
+        "valor": "Femenino",
+        "descripcion": "Femenino"
+      },
+      "carrera": {
+        "valor": "Enfermería",
+        "descripcion": "Enfermería"
+      },
+      "correo_institucional": {
+        "valor": "est14@unicesar.edu.co",
+        "descripcion": "est14@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est14@gmail.com",
+        "descripcion": "est14@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Bus",
+        "descripcion": "Bus"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Jue",
+        "descripcion": "Jue"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-15",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 29, 31, 34, 39, 56, 64",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 29, 31, 34, 39, 56, 64] Todos los campos con valores válidos (carrera = Instrumentación Quirúrgica).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458415",
+        "descripcion": "1067458415"
+      },
+      "genero": {
+        "valor": "Otro",
+        "descripcion": "Otro"
+      },
+      "carrera": {
+        "valor": "Instrumentación Quirúrgica",
+        "descripcion": "Instrumentación Quirúrgica"
+      },
+      "correo_institucional": {
+        "valor": "est15@unicesar.edu.co",
+        "descripcion": "est15@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est15@gmail.com",
+        "descripcion": "est15@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Carro",
+        "descripcion": "Carro"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Vie",
+        "descripcion": "Vie"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-16",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 40, 57, 60",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 40, 57, 60] Todos los campos con valores válidos (carrera = Derecho).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458416",
+        "descripcion": "1067458416"
+      },
+      "genero": {
+        "valor": "Prefiero no decirlo",
+        "descripcion": "Prefiero no decirlo"
+      },
+      "carrera": {
+        "valor": "Derecho",
+        "descripcion": "Derecho"
+      },
+      "correo_institucional": {
+        "valor": "est16@unicesar.edu.co",
+        "descripcion": "est16@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est16@gmail.com",
+        "descripcion": "est16@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-17",
+    "tipo": "valido",
+    "tabla": "Clases de equivalencia – Casos Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 26, 31, 34, 37, 58, 61",
+    "descripcion": "[Clases 1, 4, 7, 11, 14, 16, 19, 22, 26, 31, 34, 37, 58, 61] Todos los campos con valores válidos (carrera = Psicología).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458417",
+        "descripcion": "1067458417"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Psicología",
+        "descripcion": "Psicología"
+      },
+      "correo_institucional": {
+        "valor": "est17@unicesar.edu.co",
+        "descripcion": "est17@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est17@gmail.com",
+        "descripcion": "est17@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Bicicleta",
+        "descripcion": "Bicicleta"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Mar",
+        "descripcion": "Mar"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-18",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "2, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 2] nombre con más de 100 caracteres; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el nombre supera los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-19",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "3, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 3] nombre vacío (null); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el nombre es obligatorio. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": null,
+        "descripcion": "(null)"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-20",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 5, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 5] apellidos con más de 100 caracteres; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque los apellidos superan los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-21",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 6, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 6] apellidos vacío (null); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque los apellidos son obligatorios. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": null,
+        "descripcion": "(null)"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-22",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 8, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 8] cedula con más de 20 dígitos; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la cédula supera los 20 dígitos. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "123456789012345678901",
+        "descripcion": "123456789012345678901 (21 dígitos)"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-23",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 9, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 9] cedula vacía (null); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la cédula es obligatoria. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": null,
+        "descripcion": "(null)"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-24",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 10, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 10] cedula ya registrada en otra inscripción; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la cédula ya está registrada (cédula duplicada). Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067458401",
+        "descripcion": "1067458401 (ya registrada)"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-25",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 12, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 12] correo_institucional con más de 150 caracteres; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el correo institucional supera los 150 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijk@unicesar.edu.co",
+        "descripcion": "(151 caracteres)"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-26",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 13, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 13] correo_institucional vacío (null); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el correo institucional es obligatorio. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": null,
+        "descripcion": "(null)"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-27",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 15, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 15] correo_personal con más de 150 caracteres; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el correo personal supera los 150 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijk@unicesar.edu.co",
+        "descripcion": "(151 caracteres)"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-28",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 17, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 17] lugar_origen con más de 100 caracteres; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el lugar de origen supera los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-29",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 18, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 18] lugar_origen vacío (null); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el lugar de origen es obligatorio. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": null,
+        "descripcion": "(null)"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-30",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 20, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 20] lugar_residencia con más de 100 caracteres; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el lugar de residencia supera los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-31",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 21, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 21] lugar_residencia vacío (null); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el lugar de residencia es obligatorio. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": null,
+        "descripcion": "(null)"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-32",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 23, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 23] ocupacion_padres con más de 100 caracteres; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la ocupación de los padres supera los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-33",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 24, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 24] ocupacion_padres vacío (null); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la ocupación de los padres es obligatoria. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": null,
+        "descripcion": "(null)"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-34",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 30, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 30] dias_semana con un valor diferente a los de la lista (Lun, Mar, Mié, Jue, Vie); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el día de asistencia no pertenece a la lista. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Sáb",
+        "descripcion": "Sáb"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-35",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 32, 34, 37, 51, 60",
+    "descripcion": "[Clase 32] sisben_pdf con formato diferente a PDF o PNG; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el formato del archivo del SISBEN no es PDF ni PNG. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.docx",
+        "descripcion": "sisben.docx"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-36",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 33, 34, 37, 51, 60",
+    "descripcion": "[Clase 33] sisben_pdf de más de 5 MB; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el archivo del SISBEN supera los 5 MB. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben_6MB.pdf",
+        "descripcion": "sisben.pdf (6 MB)"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-37",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 35, 37, 51, 60",
+    "descripcion": "[Clase 35] cedula_pdf con formato diferente a PDF o PNG; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el formato del archivo de la cédula no es PDF ni PNG. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.docx",
+        "descripcion": "cedula.docx"
+      }
+    }
+  },
+  {
+    "id": "CP-38",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 36, 37, 51, 60",
+    "descripcion": "[Clase 36] cedula_pdf de más de 5 MB; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el archivo de la cédula supera los 5 MB. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula_6MB.pdf",
+        "descripcion": "cedula.pdf (6 MB)"
+      }
+    }
+  },
+  {
+    "id": "CP-39",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 41, 51, 60",
+    "descripcion": "[Clase 41] genero con un valor diferente a los de la lista; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el género no pertenece a la lista. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Desconocido",
+        "descripcion": "Desconocido"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-40",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 59, 60",
+    "descripcion": "[Clase 59] carrera con un valor diferente a los de la lista; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la carrera no pertenece a la lista. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Medicina",
+        "descripcion": "Medicina"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-41",
+    "tipo": "invalido",
+    "tabla": "Clases de equivalencia – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 65",
+    "descripcion": "[Clase 65] medio_transporte con un valor diferente a los de la lista; resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el medio de transporte no pertenece a la lista. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "Avión",
+        "descripcion": "Avión"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-42",
+    "tipo": "valido",
+    "tabla": "Valores límite – Casos Válidos",
+    "clases": "66, 72, 78, 84, 90, 95, 101, 107, 25, 113, 116, 37, 51, 60",
+    "descripcion": "[Clases 66, 72, 78, 84, 90, 95, 101, 107, 25, 113, 116, 37, 51, 60] Valores límite válidos en el mínimo del rango (nombre, apellidos, lugar_origen, lugar_residencia y ocupacion_padres de 1 carácter; cedula de 1 dígito; correo_institucional de 1 carácter; correo_personal vacío; archivos de 5242879 bytes).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "A",
+        "descripcion": "A (1 carácter)"
+      },
+      "apellidos": {
+        "valor": "M",
+        "descripcion": "M (1 carácter)"
+      },
+      "cedula": {
+        "valor": "1",
+        "descripcion": "1"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "a",
+        "descripcion": "a (1 carácter)"
+      },
+      "correo_personal": {
+        "valor": "",
+        "descripcion": "(vacío, 0 caracteres)"
+      },
+      "lugar_origen": {
+        "valor": "V",
+        "descripcion": "V (1 carácter)"
+      },
+      "lugar_residencia": {
+        "valor": "V",
+        "descripcion": "V (1 carácter)"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "A",
+        "descripcion": "A (1 carácter)"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben_5242879.pdf",
+        "descripcion": "5242879 bytes"
+      },
+      "cedula_pdf": {
+        "valor": "cedula_5242879.pdf",
+        "descripcion": "5242879 bytes"
+      }
+    }
+  },
+  {
+    "id": "CP-43",
+    "tipo": "valido",
+    "tabla": "Valores límite – Casos Válidos",
+    "clases": "67, 73, 79, 85, 91, 96, 102, 108, 25, 114, 117, 37, 51, 60",
+    "descripcion": "[Clases 67, 73, 79, 85, 91, 96, 102, 108, 25, 114, 117, 37, 51, 60] Valores límite válidos en el mínimo + 1 (2 caracteres; cedula de 2 dígitos; correo_personal de 1 carácter; archivos de 5242880 bytes).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "Al",
+        "descripcion": "Al (2 caracteres)"
+      },
+      "apellidos": {
+        "valor": "Ma",
+        "descripcion": "Ma (2 caracteres)"
+      },
+      "cedula": {
+        "valor": "12",
+        "descripcion": "12"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "ab",
+        "descripcion": "ab (2 caracteres)"
+      },
+      "correo_personal": {
+        "valor": "a",
+        "descripcion": "a (1 carácter)"
+      },
+      "lugar_origen": {
+        "valor": "Va",
+        "descripcion": "Va (2 caracteres)"
+      },
+      "lugar_residencia": {
+        "valor": "Va",
+        "descripcion": "Va (2 caracteres)"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Ab",
+        "descripcion": "Ab (2 caracteres)"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben_5242880.pdf",
+        "descripcion": "5242880 bytes"
+      },
+      "cedula_pdf": {
+        "valor": "cedula_5242880.pdf",
+        "descripcion": "5242880 bytes"
+      }
+    }
+  },
+  {
+    "id": "CP-44",
+    "tipo": "valido",
+    "tabla": "Valores límite – Casos Válidos",
+    "clases": "68, 74, 80, 86, 92, 97, 103, 109, 25, 113, 116, 37, 51, 60",
+    "descripcion": "[Clases 68, 74, 80, 86, 92, 97, 103, 109, 25, 113, 116, 37, 51, 60] Valores límite válidos en el máximo − 1 (99 caracteres; cedula de 19 dígitos; correos de 149 caracteres; archivos de 5242879 bytes).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijk",
+        "descripcion": "(99 caracteres)"
+      },
+      "apellidos": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijk",
+        "descripcion": "(99 caracteres)"
+      },
+      "cedula": {
+        "valor": "1234567890123456789",
+        "descripcion": "(19 dígitos)"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghi@unicesar.edu.co",
+        "descripcion": "(149 caracteres)"
+      },
+      "correo_personal": {
+        "valor": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghi@unicesar.edu.co",
+        "descripcion": "(149 caracteres)"
+      },
+      "lugar_origen": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijk",
+        "descripcion": "(99 caracteres)"
+      },
+      "lugar_residencia": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijk",
+        "descripcion": "(99 caracteres)"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijk",
+        "descripcion": "(99 caracteres)"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben_5242879.pdf",
+        "descripcion": "5242879 bytes"
+      },
+      "cedula_pdf": {
+        "valor": "cedula_5242879.pdf",
+        "descripcion": "5242879 bytes"
+      }
+    }
+  },
+  {
+    "id": "CP-45",
+    "tipo": "valido",
+    "tabla": "Valores límite – Casos Válidos",
+    "clases": "69, 75, 81, 87, 93, 98, 104, 110, 25, 114, 117, 37, 51, 60",
+    "descripcion": "[Clases 69, 75, 81, 87, 93, 98, 104, 110, 25, 114, 117, 37, 51, 60] Valores límite válidos en el máximo (100 caracteres; cedula de 20 dígitos; correos de 150 caracteres; archivos de 5242880 bytes).",
+    "esperado": "El sistema registra la inscripción con estado PENDIENTE y fecha de solicitud automática. Resultado: Ok",
+    "campos": {
+      "nombre": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijkl",
+        "descripcion": "(100 caracteres)"
+      },
+      "apellidos": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijkl",
+        "descripcion": "(100 caracteres)"
+      },
+      "cedula": {
+        "valor": "12345678901234567890",
+        "descripcion": "(20 dígitos)"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghij@unicesar.edu.co",
+        "descripcion": "(150 caracteres)"
+      },
+      "correo_personal": {
+        "valor": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghij@unicesar.edu.co",
+        "descripcion": "(150 caracteres)"
+      },
+      "lugar_origen": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijkl",
+        "descripcion": "(100 caracteres)"
+      },
+      "lugar_residencia": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijkl",
+        "descripcion": "(100 caracteres)"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijkl",
+        "descripcion": "(100 caracteres)"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben_5242880.pdf",
+        "descripcion": "5242880 bytes"
+      },
+      "cedula_pdf": {
+        "valor": "cedula_5242880.pdf",
+        "descripcion": "5242880 bytes"
+      }
+    }
+  },
+  {
+    "id": "CP-46",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "70, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 70] Valor límite: nombre con 0 caracteres (uno por debajo del mínimo de 1); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el nombre está vacío. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "",
+        "descripcion": "(0 caracteres)"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-47",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "71, 4, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 71] Valor límite: nombre con 101 caracteres (uno por encima del máximo de 100); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el nombre supera los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-48",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 76, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 76] Valor límite: apellidos con 0 caracteres (uno por debajo del mínimo de 1); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque los apellidos están vacíos. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "",
+        "descripcion": "(0 caracteres)"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-49",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 77, 7, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 77] Valor límite: apellidos con 101 caracteres (uno por encima del máximo de 100); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque los apellidos superan los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-50",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 82, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 82] Valor límite: cedula con 0 dígitos (uno por debajo del mínimo de 1); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la cédula está vacía. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "",
+        "descripcion": "(0 dígitos)"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-51",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 83, 11, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 83] Valor límite: cedula con 21 dígitos (uno por encima del máximo de 20); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la cédula supera los 20 dígitos. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "123456789012345678901",
+        "descripcion": "123456789012345678901 (21 dígitos)"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-52",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 88, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 88] Valor límite: correo_institucional con 0 caracteres (uno por debajo del mínimo de 1); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el correo institucional está vacío. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "",
+        "descripcion": "(0 caracteres)"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-53",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 89, 14, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 89] Valor límite: correo_institucional con 151 caracteres (uno por encima del máximo de 150); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el correo institucional supera los 150 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijk@unicesar.edu.co",
+        "descripcion": "(151 caracteres)"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-54",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 94, 16, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 94] Valor límite: correo_personal con 151 caracteres (uno por encima del máximo de 150); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el correo personal supera los 150 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz0123456789abcdefghijk@unicesar.edu.co",
+        "descripcion": "(151 caracteres)"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-55",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 99, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 99] Valor límite: lugar_origen con 0 caracteres (uno por debajo del mínimo de 1); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el lugar de origen está vacío. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "",
+        "descripcion": "(0 caracteres)"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-56",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 100, 19, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 100] Valor límite: lugar_origen con 101 caracteres (uno por encima del máximo de 100); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el lugar de origen supera los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-57",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 105, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 105] Valor límite: lugar_residencia con 0 caracteres (uno por debajo del mínimo de 1); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el lugar de residencia está vacío. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "",
+        "descripcion": "(0 caracteres)"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-58",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 106, 22, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 106] Valor límite: lugar_residencia con 101 caracteres (uno por encima del máximo de 100); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el lugar de residencia supera los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-59",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 111, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 111] Valor límite: ocupacion_padres con 0 caracteres (uno por debajo del mínimo de 1); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la ocupación de los padres está vacía. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "",
+        "descripcion": "(0 caracteres)"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-60",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 112, 25, 31, 34, 37, 51, 60",
+    "descripcion": "[Clase 112] Valor límite: ocupacion_padres con 101 caracteres (uno por encima del máximo de 100); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque la ocupación de los padres supera los 100 caracteres. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm",
+        "descripcion": "(101 caracteres)"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-61",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 115, 34, 37, 51, 60",
+    "descripcion": "[Clase 115] Valor límite: sisben_pdf de 5242881 bytes (uno por encima del máximo de 5 MB); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el archivo del SISBEN supera los 5 MB. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben_5242881.pdf",
+        "descripcion": "5242881 bytes"
+      },
+      "cedula_pdf": {
+        "valor": "cedula.pdf",
+        "descripcion": "cedula.pdf"
+      }
+    }
+  },
+  {
+    "id": "CP-62",
+    "tipo": "invalido",
+    "tabla": "Valores límite – Casos no Válidos",
+    "clases": "1, 4, 7, 11, 14, 16, 19, 22, 25, 31, 118, 37, 51, 60",
+    "descripcion": "[Clase 118] Valor límite: cedula_pdf de 5242881 bytes (uno por encima del máximo de 5 MB); resto de campos en su valor válido base.",
+    "esperado": "El sistema rechaza la solicitud y genera un error porque el archivo de la cédula supera los 5 MB. Resultado: Error",
+    "campos": {
+      "nombre": {
+        "valor": "Maria",
+        "descripcion": "Maria"
+      },
+      "apellidos": {
+        "valor": "Maestre",
+        "descripcion": "Maestre"
+      },
+      "cedula": {
+        "valor": "1067459000",
+        "descripcion": "1067459000"
+      },
+      "genero": {
+        "valor": "Masculino",
+        "descripcion": "Masculino"
+      },
+      "carrera": {
+        "valor": "Ingeniería de Sistemas",
+        "descripcion": "Ingeniería de Sistemas"
+      },
+      "correo_institucional": {
+        "valor": "est1@unicesar.edu.co",
+        "descripcion": "est1@unicesar.edu.co"
+      },
+      "correo_personal": {
+        "valor": "est1@gmail.com",
+        "descripcion": "est1@gmail.com"
+      },
+      "lugar_origen": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "lugar_residencia": {
+        "valor": "Valledupar",
+        "descripcion": "Valledupar"
+      },
+      "medio_transporte": {
+        "valor": "A pie",
+        "descripcion": "A pie"
+      },
+      "ocupacion_padres": {
+        "valor": "Abogado",
+        "descripcion": "Abogado"
+      },
+      "dias_semana": {
+        "valor": "Lun",
+        "descripcion": "Lun"
+      },
+      "sisben_pdf": {
+        "valor": "sisben.pdf",
+        "descripcion": "sisben.pdf"
+      },
+      "cedula_pdf": {
+        "valor": "cedula_5242881.pdf",
+        "descripcion": "5242881 bytes"
+      }
+    }
+  }
+]

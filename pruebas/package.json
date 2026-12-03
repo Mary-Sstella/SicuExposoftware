@@ -1,0 +1,19 @@
+{
+  "name": "pruebas-create-inscripcion",
+  "private": true,
+  "scripts": {
+    "casos": "node leer_casos.js && node generar_coleccion.js",
+    "fixtures": "node generar_fixtures.js",
+    "ejecutar_pruebas": "node ejecutar_pruebas.js",
+    "evidencias": "node generar_evidencias.js",
+    "word": "node actualizar_word.js",
+    "todo": "npm run casos && npm run fixtures && npm run ejecutar_pruebas && npm run evidencias && npm run word"
+  },
+  "devDependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "jszip": "^3.10.2",
+    "newman": "^6.2.3",
+    "pg": "^8.23.1",
+    "playwright-core": "^1.64.1"
+  }
+}

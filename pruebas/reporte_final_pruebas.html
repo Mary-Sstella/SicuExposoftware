@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SICU – Reporte de pruebas de integración</title>
+<style>
+:root{--ok:#2e9d4f;--mal:#e0443a;--ink:#1f2937;--gris:#6b7280;--borde:#e5e7eb;--mor:#5b3fd1}
+*{box-sizing:border-box}html{font-size:calc(100vw/120)}
+body{margin:0;background:#eceef3;color:var(--ink);font:1rem/1.4 Segoe UI,Arial,sans-serif}
+.barra{background:#35404f;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2rem;font-size:1.15rem}
+.barra b{font-weight:600}.chips{display:flex;gap:2rem}.chips span{display:flex;gap:.5rem;align-items:center}
+.chips .v{color:#7be0a0}.chips .r{color:#ff8b83}
+.tira{height:.3rem;background:linear-gradient(90deg,var(--ok) 85%,var(--mal) 0)}
+.diapo{min-height:calc(100vw*9/16 - 4.5rem);padding:2.2rem 3rem;display:flex;flex-direction:column;gap:1.6rem;background:#fff}
+.diapo h1{margin:0;font-size:2.7rem;color:#1b2540}.diapo .sub{color:var(--gris);font-size:1.3rem;margin-top:-1rem}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.kpi{border:.1rem solid var(--borde);border-radius:1rem;padding:1.3rem 1.6rem;display:flex;gap:1.3rem;align-items:center}
+.kpi .dona{width:6.5rem;height:6.5rem;flex:none}.kpi h2{margin:0;font-size:1.25rem;color:var(--gris);font-weight:600}
+.kpi .n{font-size:3.2rem;font-weight:700;line-height:1.1}.kpi .n small{font-size:1.4rem;color:var(--gris);font-weight:500}
+.kpi p{margin:.2rem 0 0;font-size:1.05rem;color:var(--gris)}
+.kpi.total{background:#1b2540;color:#fff;border:0}.kpi.total h2,.kpi.total p{color:#c9d0e4}
+.hall{display:grid;grid-template-columns:1.15fr 1fr;gap:1.6rem;align-items:start}
+.barras{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem 2rem}.bar{display:grid;grid-template-columns:11rem 1fr 3rem;gap:.8rem;align-items:center;font-size:1.1rem}.pista{height:.9rem;background:#f3d4d1;border-radius:1rem;overflow:hidden}.pista div{height:100%;background:var(--ok)}.bar b{text-align:right}
+.panel{border:.1rem solid var(--borde);border-radius:1rem;padding:1.2rem 1.6rem}
+.panel h2{margin:0 0 .7rem;font-size:1.45rem}.panel li{margin:.35rem 0;font-size:1.12rem}
+.panel ul{margin:0;padding-left:1.3rem}.panel .mal{color:var(--mal);font-weight:600}.panel .ok{color:var(--ok);font-weight:600}
+.pie{color:var(--gris);font-size:.95rem;display:flex;justify-content:space-between}
+main{max-width:84rem;margin:auto;padding:2.2rem 1.5rem}main h2.sec{font-size:1.8rem;margin:2.4rem 0 1rem;color:#1b2540}
+.tarjeta{background:#fff;border-radius:.8rem;box-shadow:0 .1rem .4rem #0002;margin-bottom:1.3rem;overflow:hidden}
+.tarjeta header{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.4rem}
+.tarjeta h3{margin:0;font-size:1.25rem;font-weight:600}.meta{display:flex;gap:1.2rem;color:var(--gris);font-size:.95rem;margin-top:.3rem}
+.meta .v{color:var(--ok)}.meta .r{color:var(--mal)}.dona{flex:none}
+.fila{display:flex;gap:.9rem;align-items:flex-start;padding:.55rem 1.4rem;border-top:.1rem solid var(--borde);font-size:1.02rem}
+.fila i{flex:none;width:1.4rem;height:1.4rem;border-radius:50%;color:#fff;font-style:normal;font-size:.85rem;display:grid;place-items:center;margin-top:.1rem}
+.fila.ok i{background:var(--ok)}.fila.mal i{background:var(--mal)}.fila>div{flex:1}.fila>span{color:var(--gris);font-size:.9rem}
+.fila small{display:block;color:var(--gris);font-size:.88rem;margin-top:.1rem}.fila.mal small{color:var(--mal)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:.8rem;overflow:hidden;box-shadow:0 .1rem .4rem #0002;font-size:.98rem}
+td,th{padding:.45rem .9rem;text-align:left;border-top:.1rem solid var(--borde)}th{background:#35404f;color:#fff;border:0}
+tr.ok .est{color:var(--ok);font-weight:600}tr.mal .est{color:var(--mal);font-weight:600}tr.mal{background:#fff6f5}
+details summary{cursor:pointer;font-size:1.2rem;font-weight:600;margin:.8rem 0}
+@media print{.diapo{page-break-after:always}}
+</style></head><body>
+<div class="barra"><b>SICU – Reporte de pruebas de integración</b>
+  <div class="chips"><span>▣ 33 pruebas</span><span class="v">● 28 pasaron</span><span class="r">● 5 fallaron</span></div></div>
+<div class="tira"></div>
+
+<div class="diapo">
+  <h1>Resultados de las pruebas de integración de SICU</h1>
+  <div class="sub">Sistema de Información para el Comedor Universitario · ejecución del 29 de noviembre de 2026</div>
+  <div class="kpis">
+    <div class="kpi total"><svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--mal)" stroke-width="4" opacity="0.9"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="84.84848484848484 15.151515151515156" transform="rotate(-90 18 18)"/></svg><div><h2>Total de integración</h2><div class="n">28<small> / 33</small></div><p>85 % de los casos pasó</p></div></div>
+    <div class="kpi"><svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--mal)" stroke-width="4" opacity="0.9"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="88.23529411764706 11.764705882352942" transform="rotate(-90 18 18)"/></svg><div><h2>Integración incremental</h2><div class="n">15<small> / 17</small></div><p>8 integraciones</p></div></div>
+    <div class="kpi"><svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--mal)" stroke-width="4" opacity="0.9"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="81.25 18.75" transform="rotate(-90 18 18)"/></svg><div><h2>Integración por hilos</h2><div class="n">13<small> / 16</small></div><p>Flujos completos · 5 hilos</p></div></div>
+  </div>
+  <div class="hall">
+    <div class="panel"><h2>Lo que funciona</h2><ul>
+      <li><span class="ok">Flujos principales:</span> inscripción, aprobación, selección de día y rango, reserva con turno y descuento de almuerzo, y asistencia por huella y cédula.</li>
+      <li><span class="ok">6 de 8 integraciones incrementales</span> pasan completas.</li>
+      <li><span class="ok">Datos correctos:</span> las pruebas comprueban la base de datos, no solo la pantalla.</li>
+    </ul></div>
+    <div class="panel"><h2>Hallazgos a corregir</h2><ul>
+            <li><span class="mal">CI-11</span> QR de estudiante sin reserva hoy</li><li><span class="mal">CI-16</span> Día deshabilitado por el admin</li><li><span class="mal">CH-05</span> Día no habilitado para el estudiante</li><li><span class="mal">CH-13</span> Adjunto .zip</li><li><span class="mal">CH-16</span> Calificación 5 con comentario vacío</li>
+    </ul></div>
+  </div>
+  <div class="panel"><h2>Integración por módulo</h2><div class="barras"><div class="bar"><span>Inscripción</span><div class="pista"><div style="width:100%"></div></div><b>5/5</b></div><div class="bar"><span>Aprobación de inscripciones</span><div class="pista"><div style="width:100%"></div></div><b>2/2</b></div><div class="bar"><span>Reservas</span><div class="pista"><div style="width:88%"></div></div><b>7/8</b></div><div class="bar"><span>Asistencia</span><div class="pista"><div style="width:89%"></div></div><b>8/9</b></div><div class="bar"><span>Configuración y reservas</span><div class="pista"><div style="width:50%"></div></div><b>1/2</b></div><div class="bar"><span>Soporte</span><div class="pista"><div style="width:75%"></div></div><b>3/4</b></div><div class="bar"><span>Reseñas</span><div class="pista"><div style="width:67%"></div></div><b>2/3</b></div></div></div>
+  <div class="pie"><span>Entorno local aislado (base PostgreSQL en Docker, Electron). Producción no se modificó.</span><span>SICU · Pruebas de integración (Cypress)</span></div>
+</div>
+
+<main>
+  <h2 class="sec">Integración incremental</h2>
+  <section class="tarjeta">
+    <header><div><h3>Integración (3-7) RegistrarDatos – CrearInscripcion()</h3>
+      <div class="meta"><span>⏱ 8.4s</span><span>▣ 2</span><span class="v">✓ 2</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CI-01</b> Inscripción con documentos válidos<small>Inscripción PENDIENTE con las rutas de los 2 PDF y confirmación en pantalla.</small></div><span>4.3s</span></div><div class="fila ok"><i>✓</i><div><b>CI-02</b> Documento no permitido o mayor a 5 MB<small>Docx rechazado por el backend (400) y PDF de 7 MB rechazado por la interfaz; no se guarda nada.</small></div><span>4.1s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Integración (3-8)(8-17) AprobarDatos() – RegistrarEstudiante()</h3>
+      <div class="meta"><span>⏱ 5.0s</span><span>▣ 2</span><span class="v">✓ 2</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CI-03</b> Aprobar inscripción con cupo<small>Estudiante + usuario ESTUDIANTE creados; inscripción APROBADO con Lun/Mié.</small></div><span>3.1s</span></div><div class="fila ok"><i>✓</i><div><b>CI-04</b> Aprobar inscripción sin cupo<small>Mensaje de sin cupo (409); no se crea el estudiante; sigue PENDIENTE.</small></div><span>1.9s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Integración (5-10)(10-19) SeleccionDia() – SeleccionRango()</h3>
+      <div class="meta"><span>⏱ 5.9s</span><span>▣ 2</span><span class="v">✓ 2</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CI-05</b> Seleccionar mañana lista rangos con cupos<small>Cupos mostrados = capacidad − ocupados (17 y 20).</small></div><span>3.4s</span></div><div class="fila ok"><i>✓</i><div><b>CI-06</b> Reservar para hoy o una fecha pasada<small>Rechazado (400) y sin reserva. La pantalla muestra un mensaje genérico (lee &quot;message&quot; en vez de &quot;msg&quot;).</small></div><span>2.4s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Integración (5-11)(11-20)(20-24) ValidarReserva() – AsignarTurno() – DescontarAlmuerzo()</h3>
+      <div class="meta"><span>⏱ 7.5s</span><span>▣ 3</span><span class="v">✓ 3</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CI-07</b> Reserva con pago aprobado asigna turno 11<small>Turno 11 PENDIENTE y saldo de almuerzos −1.</small></div><span>3.4s</span></div><div class="fila ok"><i>✓</i><div><b>CI-08</b> Reserva sin pago aprobado<small>Rechazado (403) sin turno ni descuento; la pantalla muestra un mensaje genérico.</small></div><span>2.0s</span></div><div class="fila ok"><i>✓</i><div><b>CI-09</b> Reserva con otra reserva activa<small>Muestra la reserva activa; la API rechaza la segunda con 409.</small></div><span>2.1s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Integración (6-14)(14-21)(21-25) ValidarQr() – EscanearQr() – RegistrarAsistencia()</h3>
+      <div class="meta"><span>⏱ 10.1s</span><span>▣ 2</span><span class="v">✓ 1</span><span class="r">✕ 1</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--mal)" stroke-width="4" opacity="0.9"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="50 50" transform="rotate(-90 18 18)"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CI-10</b> QR de estudiante con reserva hoy<small>QR leído por la cámara; reserva ENTREGADA (QR).</small></div><span>5.2s</span></div><div class="fila mal"><i>✕</i><div><b>CI-11</b> QR de estudiante sin reserva hoy<small>AssertionError: no se registra asistencia: expected 'ENTREGADA' to equal 'PENDIENTE'</small></div><span>4.9s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Integración (6-15)(15-22)(22-26) ValidarBiometria() – EscanearHuella() – RegistrarAsistencia()</h3>
+      <div class="meta"><span>⏱ 12.5s</span><span>▣ 2</span><span class="v">✓ 2</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CI-12</b> Huella registrada con reserva hoy<small>Huella validada; reserva ENTREGADA (HUELLA).</small></div><span>7.6s</span></div><div class="fila ok"><i>✓</i><div><b>CI-13</b> Huella no registrada<small>Rechazada con «Huella no registrada»; sin entrega.</small></div><span>4.9s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Integración (6-16)(16-23) ValidarCedulaManual() – RegistrarAsistencia()</h3>
+      <div class="meta"><span>⏱ 7.0s</span><span>▣ 2</span><span class="v">✓ 2</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CI-14</b> Cédula con reserva hoy<small>Entrega manual registrada (MANUAL).</small></div><span>4.2s</span></div><div class="fila ok"><i>✓</i><div><b>CI-15</b> Cédula inexistente<small>Rechazado (404); el mensaje no distingue cédula inexistente de estudiante sin reserva.</small></div><span>2.8s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Integración (1-2)(2-5) ActualizarConfiguracion() – Reservas</h3>
+      <div class="meta"><span>⏱ 18.2s</span><span>▣ 2</span><span class="v">✓ 1</span><span class="r">✕ 1</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--mal)" stroke-width="4" opacity="0.9"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="50 50" transform="rotate(-90 18 18)"/></svg></header>
+    <div class="fila mal"><i>✕</i><div><b>CI-16</b> Día deshabilitado por el admin<small>AssertionError: Timed out retrying after 2000ms: Expected to find element: `[data-cy=error-reserva]`, but never found it.</small></div><span>12.4s</span></div><div class="fila ok"><i>✓</i><div><b>CI-17</b> Día habilitado de nuevo<small>Día rehabilitado; reserva PENDIENTE con turno 1.</small></div><span>5.8s</span></div>
+  </section>
+  <h2 class="sec">Integración por hilos</h2>
+  <section class="tarjeta">
+    <header><div><h3>Hilo 1 Inscripción (IUInscripcion – Inscripcion – Documento – BD)</h3>
+      <div class="meta"><span>⏱ 12.9s</span><span>▣ 3</span><span class="v">✓ 3</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CH-01</b> Inscripción completa visible en Solicitudes<small>Aparece PENDIENTE en Solicitudes con sus 2 documentos.</small></div><span>7.1s</span></div><div class="fila ok"><i>✓</i><div><b>CH-02</b> Cédula vacía<small>Campo obligatorio marcado; 0 peticiones a la API.</small></div><span>1.7s</span></div><div class="fila ok"><i>✓</i><div><b>CH-03</b> SISBEN de 6 MB<small>Rechazado en la interfaz; no se suben archivos ni se guarda.</small></div><span>4.1s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Hilo 2 Reservar turno (IUReserva – Reserva – BD)</h3>
+      <div class="meta"><span>⏱ 12.9s</span><span>▣ 3</span><span class="v">✓ 2</span><span class="r">✕ 1</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--mal)" stroke-width="4" opacity="0.9"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="66.66666666666666 33.33333333333334" transform="rotate(-90 18 18)"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CH-04</b> Reserva en rango con 5 ocupados<small>Turno 6 PENDIENTE y un almuerzo menos.</small></div><span>4.0s</span></div><div class="fila mal"><i>✕</i><div><b>CH-05</b> Día no habilitado para el estudiante<small>AssertionError: Timed out retrying after 2000ms: Expected to find element: `[data-cy=error-reserva]`, but never found it.</small></div><span>6.2s</span></div><div class="fila ok"><i>✓</i><div><b>CH-06</b> Rango sin cupos<small>Rango marcado «Lleno»; API 400; sin reserva ni descuento.</small></div><span>2.6s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Hilo 3 Registro de asistencia (IUAsistencia – Asistencia – BD)</h3>
+      <div class="meta"><span>⏱ 10.5s</span><span>▣ 3</span><span class="v">✓ 3</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CH-07</b> Validar con QR a estudiante con reserva hoy<small>Datos y turno en pantalla; ENTREGADA (QR).</small></div><span>5.3s</span></div><div class="fila ok"><i>✓</i><div><b>CH-08</b> Validar por cédula al mismo estudiante de CH-07<small>Rechazado (409 «La asistencia ya fue registrada»); sin segunda entrega.</small></div><span>1.9s</span></div><div class="fila ok"><i>✓</i><div><b>CH-09</b> Huella de estudiante sin reserva hoy<small>Rechazado con «No tiene almuerzo asignado para hoy».</small></div><span>3.4s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Hilo 4 Solicitud de soporte (IUSoporte – Soporte – Almacenamiento – BD)</h3>
+      <div class="meta"><span>⏱ 24.9s</span><span>▣ 4</span><span class="v">✓ 3</span><span class="r">✕ 1</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--mal)" stroke-width="4" opacity="0.9"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="75 25" transform="rotate(-90 18 18)"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CH-10</b> Ticket con imagen adjunta<small>Ticket PENDIENTE con archivo, visible en el Buzón.</small></div><span>7.8s</span></div><div class="fila ok"><i>✓</i><div><b>CH-11</b> Ticket sin archivo<small>Ticket PENDIENTE sin archivo.</small></div><span>3.0s</span></div><div class="fila ok"><i>✓</i><div><b>CH-12</b> Asunto vacío<small>Botón deshabilitado; sin ticket.</small></div><span>2.3s</span></div><div class="fila mal"><i>✕</i><div><b>CH-13</b> Adjunto .zip<small>AssertionError: Timed out retrying after 10000ms: Expected to find element: `[data-cy=soporte-error]`, but never found it.</small></div><span>11.8s</span></div>
+  </section><section class="tarjeta">
+    <header><div><h3>Hilo 5 Enviar reseña (Interfaz reseñas – Reseña – BD – Buzón admin)</h3>
+      <div class="meta"><span>⏱ 14.8s</span><span>▣ 3</span><span class="v">✓ 2</span><span class="r">✕ 1</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--mal)" stroke-width="4" opacity="0.9"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="66.66666666666666 33.33333333333334" transform="rotate(-90 18 18)"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CH-14</b> Reseña de 4 estrellas<small>En «Mis reseñas» y Buzón; no pública.</small></div><span>5.9s</span></div><div class="fila ok"><i>✓</i><div><b>CH-15</b> Admin publica la reseña<small>Reseña pública visible en el listado.</small></div><span>3.9s</span></div><div class="fila mal"><i>✕</i><div><b>CH-16</b> Calificación 5 con comentario vacío<small>AssertionError: Timed out retrying after 2000ms: Expected to find content: '/obligatori/i' but never did.</small></div><span>5.0s</span></div>
+  </section>
+</main></body></html>

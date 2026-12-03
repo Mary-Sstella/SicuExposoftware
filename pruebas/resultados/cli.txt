@@ -1,0 +1,852 @@
+
+> ejecutar_pruebas
+> node ejecutar_pruebas.js
+
+1) Base de datos local en Docker…
+(node:14188) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+2) Limpieza inicial de cédulas de prueba…
+3) Backend real en http://localhost:3999 (BD local, Storage simulado)…
+4) Newman…
+newman
+
+SICU – createInscripcion (CP-01 a CP-62)
+
+→ CP-01 – Todos los campos con valores válidos (carrera = Licenciatura en Educación Física, Recreación y Deportes)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 24ms]
+  POST http://localhost:3999/sicu/inscripciones (node:14188) [DEP0044] DeprecationWarning: The `util.isArray` API is deprecated. Please use `Array.isArray()` instead.
+[201 Created, 1.57kB, 231ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 7ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-02 – Todos los campos con valores válidos (carrera = Licenciatura en Ciencias Naturales y Educación Ambiental)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.57kB, 13ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 3ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-03 – Todos los campos con valores válidos (carrera = Licenciatura en Lengua Castellana e Inglés)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.55kB, 10ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 5ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-04 – Todos los campos con valores válidos (carrera = Licenciatura en Arte y Folklore)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.55kB, 10ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-05 – Todos los campos con valores válidos (carrera = Administración de Empresas)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 14ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 6ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-06 – Todos los campos con valores válidos (carrera = Administración de Empresas Turísticas y Hoteleras)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.56kB, 12ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-07 – Todos los campos con valores válidos (carrera = Comercio Internacional)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 9ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-08 – Todos los campos con valores válidos (carrera = Contaduría Pública)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 12ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-09 – Todos los campos con valores válidos (carrera = Economía)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.52kB, 16ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 389B, 5ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-10 – Todos los campos con valores válidos (carrera = Ingeniería de Sistemas)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 174B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 11ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 3ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-11 – Todos los campos con valores válidos (carrera = Ingeniería Agroindustrial)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 9ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-12 – Todos los campos con valores válidos (carrera = Ingeniería Ambiental y Sanitaria)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.56kB, 12ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-13 – Todos los campos con valores válidos (carrera = Ingeniería Electrónica)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 12ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-14 – Todos los campos con valores válidos (carrera = Enfermería)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.52kB, 13ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-15 – Todos los campos con valores válidos (carrera = Instrumentación Quirúrgica)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 7ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 11ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-16 – Todos los campos con valores válidos (carrera = Derecho)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 12ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-17 – Todos los campos con valores válidos (carrera = Psicología)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 10ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-18 – nombre con más de 100 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 11ms]
+  1. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-19 – nombre vacío (null)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 9ms]
+  2. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-20 – apellidos con más de 100 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 20ms]
+  3. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-21 – apellidos vacío (null)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 7ms]
+  4. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-22 – cedula con más de 20 dígitos
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 24ms]
+  5. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-23 – cedula vacía (null)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 6ms]
+  6. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-24 – cedula ya registrada en otra inscripción
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [409 Conflict, 1.07kB, 17ms]
+  √  Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  √  Status y mensaje definidos por el controlador
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-25 – correo_institucional con más de 150 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 16ms]
+  7. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-26 – correo_institucional vacío (null)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 7ms]
+  8. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 5ms]
+  √  BD: no se creó ningún registro
+
+→ CP-27 – correo_personal con más de 150 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 16ms]
+  9. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-28 – lugar_origen con más de 100 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 18ms]
+ 10. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-29 – lugar_origen vacío (null)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 7ms]
+ 11. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 5ms]
+  √  BD: no se creó ningún registro
+
+→ CP-30 – lugar_residencia con más de 100 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 15ms]
+ 12. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-31 – lugar_residencia vacío (null)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 7ms]
+ 13. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-32 – ocupacion_padres con más de 100 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 21ms]
+ 14. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-33 – ocupacion_padres vacío (null)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 6ms]
+ 15. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-34 – dias_semana con un valor diferente a los de la lista (Lun, Mar, Mié, Jue, Vie)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 19ms]
+ 16. Status 4xx (solicitud rechazada por validación)
+ 17. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+ 18. BD: no se creó ningún registro
+
+→ CP-35 – sisben_pdf con formato diferente a PDF o PNG
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 8ms]
+  POST http://localhost:3999/sicu/inscripciones [400 Bad Request, 1.16kB, 4ms]
+  √  Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  √  Status y mensaje definidos por el controlador
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-36 – sisben_pdf de más de 5 MB
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [400 Bad Request, 1.06kB, 36ms]
+  √  Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  √  Status y mensaje definidos por el controlador
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-37 – cedula_pdf con formato diferente a PDF o PNG
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [400 Bad Request, 1.16kB, 4ms]
+  √  Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  √  Status y mensaje definidos por el controlador
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 5ms]
+  √  BD: no se creó ningún registro
+
+→ CP-38 – cedula_pdf de más de 5 MB
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [400 Bad Request, 1.06kB, 24ms]
+  √  Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  √  Status y mensaje definidos por el controlador
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-39 – genero con un valor diferente a los de la lista
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 10ms]
+ 19. Status 4xx (solicitud rechazada por validación)
+ 20. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 3ms]
+ 21. BD: no se creó ningún registro
+
+→ CP-40 – carrera con un valor diferente a los de la lista
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.52kB, 8ms]
+ 22. Status 4xx (solicitud rechazada por validación)
+ 23. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+ 24. BD: no se creó ningún registro
+
+→ CP-41 – medio_transporte con un valor diferente a los de la lista
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 7ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.54kB, 10ms]
+ 25. Status 4xx (solicitud rechazada por validación)
+ 26. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 3ms]
+ 27. BD: no se creó ningún registro
+
+→ CP-42 – Valores límite válidos en el mínimo del rango (nombre, apellidos, lugar_origen, lugar_residencia y ocupacion_padres de 1 carácter
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.48kB, 139ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 397B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-43 – Valores límite válidos en el mínimo + 1 (2 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [400 Bad Request, 1.06kB, 48ms]
+ 28. Status 201 Created
+ 29. Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 5ms]
+ 30. BD: el registro existe con estado PENDIENTE
+
+→ CP-44 – Valores límite válidos en el máximo − 1 (99 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 2.28kB, 74ms]
+  √  Status 201 Created
+  √  Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 415B, 4ms]
+  √  BD: el registro existe con estado PENDIENTE
+
+→ CP-45 – Valores límite válidos en el máximo (100 caracteres
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [400 Bad Request, 1.06kB, 39ms]
+ 31. Status 201 Created
+ 32. Respuesta con estado PENDIENTE y fecha_solicitud automática
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+ 33. BD: el registro existe con estado PENDIENTE
+
+→ CP-46 – Valor límite: nombre con 0 caracteres (uno por debajo del mínimo de 1)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 6ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 11ms]
+ 34. Status 4xx (solicitud rechazada por validación)
+ 35. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+ 36. BD: no se creó ningún registro
+
+→ CP-47 – Valor límite: nombre con 101 caracteres (uno por encima del máximo de 100)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 7ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 8ms]
+ 37. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-48 – Valor límite: apellidos con 0 caracteres (uno por debajo del mínimo de 1)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 20ms]
+ 38. Status 4xx (solicitud rechazada por validación)
+ 39. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+ 40. BD: no se creó ningún registro
+
+→ CP-49 – Valor límite: apellidos con 101 caracteres (uno por encima del máximo de 100)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 7ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 7ms]
+ 41. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-50 – Valor límite: cedula con 0 dígitos (uno por debajo del mínimo de 1)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 20ms]
+ 42. Status 4xx (solicitud rechazada por validación)
+ 43. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 380B, 4ms]
+ 44. BD: no se creó ningún registro
+
+→ CP-51 – Valor límite: cedula con 21 dígitos (uno por encima del máximo de 20)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 8ms]
+ 45. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-52 – Valor límite: correo_institucional con 0 caracteres (uno por debajo del mínimo de 1)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.52kB, 17ms]
+ 46. Status 4xx (solicitud rechazada por validación)
+ 47. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 3ms]
+ 48. BD: no se creó ningún registro
+
+→ CP-53 – Valor límite: correo_institucional con 151 caracteres (uno por encima del máximo de 150)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 7ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 7ms]
+ 49. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-54 – Valor límite: correo_personal con 151 caracteres (uno por encima del máximo de 150)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 18ms]
+ 50. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 5ms]
+  √  BD: no se creó ningún registro
+
+→ CP-55 – Valor límite: lugar_origen con 0 caracteres (uno por debajo del mínimo de 1)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 21ms]
+ 51. Status 4xx (solicitud rechazada por validación)
+ 52. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 4ms]
+ 53. BD: no se creó ningún registro
+
+→ CP-56 – Valor límite: lugar_origen con 101 caracteres (uno por encima del máximo de 100)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 5ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 6ms]
+ 54. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-57 – Valor límite: lugar_residencia con 0 caracteres (uno por debajo del mínimo de 1)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 4ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 20ms]
+ 55. Status 4xx (solicitud rechazada por validación)
+ 56. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 3ms]
+ 57. BD: no se creó ningún registro
+
+→ CP-58 – Valor límite: lugar_residencia con 101 caracteres (uno por encima del máximo de 100)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 32ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 9ms]
+ 58. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-59 – Valor límite: ocupacion_padres con 0 caracteres (uno por debajo del mínimo de 1)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [201 Created, 1.53kB, 20ms]
+ 59. Status 4xx (solicitud rechazada por validación)
+ 60. Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 390B, 3ms]
+ 61. BD: no se creó ningún registro
+
+→ CP-60 – Valor límite: ocupacion_padres con 101 caracteres (uno por encima del máximo de 100)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 8ms]
+  POST http://localhost:3999/sicu/inscripciones [500 Internal Server Error, 1.07kB, 7ms]
+ 62. Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 3ms]
+  √  BD: no se creó ningún registro
+
+→ CP-61 – Valor límite: sisben_pdf de 5242881 bytes (uno por encima del máximo de 5 MB)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [400 Bad Request, 1.06kB, 16ms]
+  √  Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  √  Status y mensaje definidos por el controlador
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+→ CP-62 – Valor límite: cedula_pdf de 5242881 bytes (uno por encima del máximo de 5 MB)
+  POST http://localhost:54321/__pruebas/preparar [200 OK, 175B, 3ms]
+  POST http://localhost:3999/sicu/inscripciones [400 Bad Request, 1.06kB, 58ms]
+  √  Status 4xx (solicitud rechazada por validación)
+  √  Respuesta con mensaje de error (msg)
+  √  Status y mensaje definidos por el controlador
+  POST http://localhost:54321/__pruebas/verificar [200 OK, 191B, 4ms]
+  √  BD: no se creó ningún registro
+
+┌─────────────────────────┬───────────────────┬──────────────────┐
+│                         │          executed │           failed │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              iterations │                 1 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│                requests │               186 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│            test-scripts │                62 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│      prerequest-scripts │                62 │                0 │
+├─────────────────────────┼───────────────────┼──────────────────┤
+│              assertions │               193 │               62 │
+├─────────────────────────┴───────────────────┴──────────────────┤
+│ total run duration: 7.9s                                       │
+├────────────────────────────────────────────────────────────────┤
+│ total data received: 26.27kB (approx)                          │
+├────────────────────────────────────────────────────────────────┤
+│ average response time: 10ms [min: 3ms, max: 231ms, s.d.: 20ms] │
+└────────────────────────────────────────────────────────────────┘
+
+[31m   # [39m[31m failure        [39m[31m detail                                                                                                    [39m
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 01.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-18 – nombre con más de 100 caracteres"                                                         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 02.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-19 – nombre vacío (null)"                                                                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 03.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-20 – apellidos con más de 100 caracteres"                                                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 04.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-21 – apellidos vacío (null)"                                                                   
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 05.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-22 – cedula con más de 20 dígitos"                                                             
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 06.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-23 – cedula vacía (null)"                                                                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 07.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-25 – correo_institucional con más de 150 caracteres"                                           
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 08.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-26 – correo_institucional vacío (null)"                                                        
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 09.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-27 – correo_personal con más de 150 caracteres"                                                
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 10.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-28 – lugar_origen con más de 100 caracteres"                                                   
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 11.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-29 – lugar_origen vacío (null)"                                                                
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 12.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-30 – lugar_residencia con más de 100 caracteres"                                               
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 13.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-31 – lugar_residencia vacío (null)"                                                            
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 14.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-32 – ocupacion_padres con más de 100 caracteres"                                               
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 15.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-33 – ocupacion_padres vacío (null)"                                                            
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 16.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-34 – dias_semana con un valor diferente a los de la lista (Lun, Mar, Mié, Jue, Vie)"           
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 17.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-34 – dias_semana con un valor diferente a los de la lista (Lun, Mar, Mié, Jue, Vie)"           
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 18.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 18 to deeply equal 17                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-34 – dias_semana con un valor diferente a los de la lista (Lun, Mar, Mié, Jue, Vie)"           
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 19.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-39 – genero con un valor diferente a los de la lista"                                          
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 20.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-39 – genero con un valor diferente a los de la lista"                                          
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 21.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 18 to deeply equal 17                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-39 – genero con un valor diferente a los de la lista"                                          
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 22.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-40 – carrera con un valor diferente a los de la lista"                                         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 23.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-40 – carrera con un valor diferente a los de la lista"                                         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 24.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 18 to deeply equal 17                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-40 – carrera con un valor diferente a los de la lista"                                         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 25.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-41 – medio_transporte con un valor diferente a los de la lista"                                
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 26.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-41 – medio_transporte con un valor diferente a los de la lista"                                
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 27.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 18 to deeply equal 17                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-41 – medio_transporte con un valor diferente a los de la lista"                                
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 28.  AssertionError  Status 201 Created                                                                                        
+                      expected response to have status code 201 but got 400                                                     
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-43 – Valores límite válidos en el mínimo + 1 (2 caracteres"                                    
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 29.  AssertionError  Respuesta con estado PENDIENTE y fecha_solicitud automática                                               
+                      expected undefined to deeply equal 'PENDIENTE'                                                            
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-43 – Valores límite válidos en el mínimo + 1 (2 caracteres"                                    
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 30.  AssertionError  BD: el registro existe con estado PENDIENTE                                                               
+                      registro en BD: expected null not to be null                                                              
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-43 – Valores límite válidos en el mínimo + 1 (2 caracteres"                                    
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 31.  AssertionError  Status 201 Created                                                                                        
+                      expected response to have status code 201 but got 400                                                     
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-45 – Valores límite válidos en el máximo (100 caracteres"                                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 32.  AssertionError  Respuesta con estado PENDIENTE y fecha_solicitud automática                                               
+                      expected undefined to deeply equal 'PENDIENTE'                                                            
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-45 – Valores límite válidos en el máximo (100 caracteres"                                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 33.  AssertionError  BD: el registro existe con estado PENDIENTE                                                               
+                      registro en BD: expected null not to be null                                                              
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-45 – Valores límite válidos en el máximo (100 caracteres"                                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 34.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-46 – Valor límite: nombre con 0 caracteres (uno por debajo del mínimo de 1)"                   
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 35.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-46 – Valor límite: nombre con 0 caracteres (uno por debajo del mínimo de 1)"                   
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 36.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 20 to deeply equal 19                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-46 – Valor límite: nombre con 0 caracteres (uno por debajo del mínimo de 1)"                   
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 37.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-47 – Valor límite: nombre con 101 caracteres (uno por encima del máximo de 100)"               
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 38.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-48 – Valor límite: apellidos con 0 caracteres (uno por debajo del mínimo de 1)"                
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 39.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-48 – Valor límite: apellidos con 0 caracteres (uno por debajo del mínimo de 1)"                
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 40.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 20 to deeply equal 19                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-48 – Valor límite: apellidos con 0 caracteres (uno por debajo del mínimo de 1)"                
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 41.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-49 – Valor límite: apellidos con 101 caracteres (uno por encima del máximo de 100)"            
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 42.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-50 – Valor límite: cedula con 0 dígitos (uno por debajo del mínimo de 1)"                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 43.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-50 – Valor límite: cedula con 0 dígitos (uno por debajo del mínimo de 1)"                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 44.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 20 to deeply equal 19                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-50 – Valor límite: cedula con 0 dígitos (uno por debajo del mínimo de 1)"                      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 45.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-51 – Valor límite: cedula con 21 dígitos (uno por encima del máximo de 20)"                    
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 46.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-52 – Valor límite: correo_institucional con 0 caracteres (uno por debajo del mínimo de 1)"     
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 47.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-52 – Valor límite: correo_institucional con 0 caracteres (uno por debajo del mínimo de 1)"     
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 48.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 21 to deeply equal 20                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-52 – Valor límite: correo_institucional con 0 caracteres (uno por debajo del mínimo de 1)"     
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 49.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-53 – Valor límite: correo_institucional con 151 caracteres (uno por encima del máximo de 150)" 
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 50.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-54 – Valor límite: correo_personal con 151 caracteres (uno por encima del máximo de 150)"      
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 51.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-55 – Valor límite: lugar_origen con 0 caracteres (uno por debajo del mínimo de 1)"             
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 52.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-55 – Valor límite: lugar_origen con 0 caracteres (uno por debajo del mínimo de 1)"             
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 53.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 21 to deeply equal 20                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-55 – Valor límite: lugar_origen con 0 caracteres (uno por debajo del mínimo de 1)"             
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 54.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-56 – Valor límite: lugar_origen con 101 caracteres (uno por encima del máximo de 100)"         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 55.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-57 – Valor límite: lugar_residencia con 0 caracteres (uno por debajo del mínimo de 1)"         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 56.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-57 – Valor límite: lugar_residencia con 0 caracteres (uno por debajo del mínimo de 1)"         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 57.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 21 to deeply equal 20                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-57 – Valor límite: lugar_residencia con 0 caracteres (uno por debajo del mínimo de 1)"         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 58.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-58 – Valor límite: lugar_residencia con 101 caracteres (uno por encima del máximo de 100)"     
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 59.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 201 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-59 – Valor límite: ocupacion_padres con 0 caracteres (uno por debajo del mínimo de 1)"         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 60.  AssertionError  Respuesta con mensaje de error (msg)                                                                      
+                      expected undefined to be a string                                                                         
+                      at assertion:1 in test-script                                                                             
+                      inside "CP-59 – Valor límite: ocupacion_padres con 0 caracteres (uno por debajo del mínimo de 1)"         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 61.  AssertionError  BD: no se creó ningún registro                                                                            
+                      total de inscripciones: expected 21 to deeply equal 20                                                    
+                      at assertion:2 in test-script                                                                             
+                      inside "CP-59 – Valor límite: ocupacion_padres con 0 caracteres (uno por debajo del mínimo de 1)"         
+[90m     [39m[90m                [39m[90m                                                                                                           [39m
+ 62.  AssertionError  Status 4xx (solicitud rechazada por validación)                                                           
+                      expected 500 to be within 400..499                                                                        
+                      at assertion:0 in test-script                                                                             
+                      inside "CP-60 – Valor límite: ocupacion_padres con 101 caracteres (uno por encima del máximo de 100)"     
+resultados.json: 26 Exitoso / 36 Fallido
+5) Limpieza final…
+   inscripciones restantes en BD local: 0

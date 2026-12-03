@@ -1,0 +1,847 @@
+◇ injected env (6) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+Enviando desde: 
+Servidor corriendo en puerto 3999
+Cron job iniciado: marcará inasistencias a las 2pm de lunes a viernes
+Cron job iniciado: recordatorio de turnos cada minuto
+Error en la conexión: Error: The server does not support SSL connections
+    at C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[32mGET[0m /health → 200 (4ms)
+[32mPOST[0m /sicu/inscripciones → 201 (2291ms)
+[32mPOST[0m /sicu/inscripciones → 201 (294ms)
+[32mPOST[0m /sicu/inscripciones → 201 (115ms)
+[32mPOST[0m /sicu/inscripciones → 201 (34ms)
+[32mPOST[0m /sicu/inscripciones → 201 (28ms)
+[32mPOST[0m /sicu/inscripciones → 201 (107ms)
+[32mPOST[0m /sicu/inscripciones → 201 (22ms)
+[32mPOST[0m /sicu/inscripciones → 201 (39ms)
+[32mPOST[0m /sicu/inscripciones → 201 (35ms)
+[32mPOST[0m /sicu/inscripciones → 201 (38ms)
+[32mPOST[0m /sicu/inscripciones → 201 (119ms)
+[32mPOST[0m /sicu/inscripciones → 201 (98ms)
+[32mPOST[0m /sicu/inscripciones → 201 (21ms)
+[32mPOST[0m /sicu/inscripciones → 201 (26ms)
+[32mPOST[0m /sicu/inscripciones → 201 (26ms)
+[32mPOST[0m /sicu/inscripciones → 201 (26ms)
+[32mPOST[0m /sicu/inscripciones → 201 (18ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (17ms)
+[ERROR NO CONTROLADO] PrismaClientValidationError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+{
+  data: {
+    apellidos: "Maestre",
+    cedula: "1067459000",
+    genero: "Masculino",
+    carrera: "Ingeniería de Sistemas",
+    correo_institucional: "est1@unicesar.edu.co",
+    correo_personal: "est1@gmail.com",
+    lugar_origen: "Valledupar",
+    lugar_residencia: "Valledupar",
+    medio_transporte: "A pie",
+    ocupacion_padres: "Abogado",
+    dias_semana: "Lun",
+    sisben_pdf: "sisben/1792859523287-sisben.pdf",
+    cedula_pdf: "cedula/1792859523289-cedula.pdf",
++   nombre: String
+  }
+}
+
+Argument `nombre` is missing.
+    at ar (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:14:1374)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7929)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (19ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (37ms)
+[ERROR NO CONTROLADO] PrismaClientValidationError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+{
+  data: {
+    nombre: "Maria",
+    cedula: "1067459000",
+    genero: "Masculino",
+    carrera: "Ingeniería de Sistemas",
+    correo_institucional: "est1@unicesar.edu.co",
+    correo_personal: "est1@gmail.com",
+    lugar_origen: "Valledupar",
+    lugar_residencia: "Valledupar",
+    medio_transporte: "A pie",
+    ocupacion_padres: "Abogado",
+    dias_semana: "Lun",
+    sisben_pdf: "sisben/1792859523572-sisben.pdf",
+    cedula_pdf: "cedula/1792859523574-cedula.pdf",
++   apellidos: String
+  }
+}
+
+Argument `apellidos` is missing.
+    at ar (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:14:1374)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7929)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (8ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (33ms)
+[ERROR NO CONTROLADO] PrismaClientValidationError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+{
+  data: {
+    nombre: "Maria",
+    apellidos: "Maestre",
+    genero: "Masculino",
+    carrera: "Ingeniería de Sistemas",
+    correo_institucional: "est1@unicesar.edu.co",
+    correo_personal: "est1@gmail.com",
+    lugar_origen: "Valledupar",
+    lugar_residencia: "Valledupar",
+    medio_transporte: "A pie",
+    ocupacion_padres: "Abogado",
+    dias_semana: "Lun",
+    sisben_pdf: "sisben/1792859523801-sisben.pdf",
+    cedula_pdf: "cedula/1792859523804-cedula.pdf",
++   cedula: String
+  }
+}
+
+Argument `cedula` is missing.
+    at ar (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:14:1374)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7929)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (9ms)
+[33mPOST[0m /sicu/inscripciones → 409 (31ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (31ms)
+[ERROR NO CONTROLADO] PrismaClientValidationError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+{
+  data: {
+    nombre: "Maria",
+    apellidos: "Maestre",
+    cedula: "1067459000",
+    genero: "Masculino",
+    carrera: "Ingeniería de Sistemas",
+    correo_personal: "est1@gmail.com",
+    lugar_origen: "Valledupar",
+    lugar_residencia: "Valledupar",
+    medio_transporte: "A pie",
+    ocupacion_padres: "Abogado",
+    dias_semana: "Lun",
+    sisben_pdf: "sisben/1792859524188-sisben.pdf",
+    cedula_pdf: "cedula/1792859524190-cedula.pdf",
++   correo_institucional: String
+  }
+}
+
+Argument `correo_institucional` is missing.
+    at ar (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:14:1374)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7929)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (9ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (24ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (28ms)
+[ERROR NO CONTROLADO] PrismaClientValidationError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+{
+  data: {
+    nombre: "Maria",
+    apellidos: "Maestre",
+    cedula: "1067459000",
+    genero: "Masculino",
+    carrera: "Ingeniería de Sistemas",
+    correo_institucional: "est1@unicesar.edu.co",
+    correo_personal: "est1@gmail.com",
+    lugar_residencia: "Valledupar",
+    medio_transporte: "A pie",
+    ocupacion_padres: "Abogado",
+    dias_semana: "Lun",
+    sisben_pdf: "sisben/1792859524578-sisben.pdf",
+    cedula_pdf: "cedula/1792859524580-cedula.pdf",
++   lugar_origen: String
+  }
+}
+
+Argument `lugar_origen` is missing.
+    at ar (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:14:1374)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7929)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (9ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (24ms)
+[ERROR NO CONTROLADO] PrismaClientValidationError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+{
+  data: {
+    nombre: "Maria",
+    apellidos: "Maestre",
+    cedula: "1067459000",
+    genero: "Masculino",
+    carrera: "Ingeniería de Sistemas",
+    correo_institucional: "est1@unicesar.edu.co",
+    correo_personal: "est1@gmail.com",
+    lugar_origen: "Valledupar",
+    medio_transporte: "A pie",
+    ocupacion_padres: "Abogado",
+    dias_semana: "Lun",
+    sisben_pdf: "sisben/1792859524781-sisben.pdf",
+    cedula_pdf: "cedula/1792859524783-cedula.pdf",
++   lugar_residencia: String
+  }
+}
+
+Argument `lugar_residencia` is missing.
+    at ar (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:14:1374)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7929)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (11ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (27ms)
+[ERROR NO CONTROLADO] PrismaClientValidationError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+{
+  data: {
+    nombre: "Maria",
+    apellidos: "Maestre",
+    cedula: "1067459000",
+    genero: "Masculino",
+    carrera: "Ingeniería de Sistemas",
+    correo_institucional: "est1@unicesar.edu.co",
+    correo_personal: "est1@gmail.com",
+    lugar_origen: "Valledupar",
+    lugar_residencia: "Valledupar",
+    medio_transporte: "A pie",
+    dias_semana: "Lun",
+    sisben_pdf: "sisben/1792859525027-sisben.pdf",
+    cedula_pdf: "cedula/1792859525029-cedula.pdf",
++   ocupacion_padres: String
+  }
+}
+
+Argument `ocupacion_padres` is missing.
+    at ar (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:14:1374)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7929)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (8ms)
+[32mPOST[0m /sicu/inscripciones → 201 (31ms)
+Error upload: undefined Tipo de archivo no permitido: application/vnd.openxmlformats-officedocument.wordprocessingml.document. Solo se aceptan PDF y PNG.
+[33mPOST[0m /sicu/inscripciones → 400 (5ms)
+Error upload: LIMIT_FILE_SIZE File too large
+[33mPOST[0m /sicu/inscripciones → 400 (66ms)
+Error upload: undefined Tipo de archivo no permitido: application/vnd.openxmlformats-officedocument.wordprocessingml.document. Solo se aceptan PDF y PNG.
+[33mPOST[0m /sicu/inscripciones → 400 (3ms)
+Error upload: LIMIT_FILE_SIZE File too large
+[33mPOST[0m /sicu/inscripciones → 400 (39ms)
+[32mPOST[0m /sicu/inscripciones → 201 (15ms)
+[32mPOST[0m /sicu/inscripciones → 201 (40ms)
+[32mPOST[0m /sicu/inscripciones → 201 (11ms)
+[32mPOST[0m /sicu/inscripciones → 201 (165ms)
+Error upload: LIMIT_FILE_SIZE File too large
+[33mPOST[0m /sicu/inscripciones → 400 (90ms)
+[32mPOST[0m /sicu/inscripciones → 201 (137ms)
+Error upload: LIMIT_FILE_SIZE File too large
+[33mPOST[0m /sicu/inscripciones → 400 (179ms)
+[32mPOST[0m /sicu/inscripciones → 201 (16ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (13ms)
+[32mPOST[0m /sicu/inscripciones → 201 (27ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (10ms)
+[32mPOST[0m /sicu/inscripciones → 201 (25ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (13ms)
+[32mPOST[0m /sicu/inscripciones → 201 (28ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (11ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (37ms)
+[32mPOST[0m /sicu/inscripciones → 201 (29ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (11ms)
+[32mPOST[0m /sicu/inscripciones → 201 (31ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (15ms)
+[32mPOST[0m /sicu/inscripciones → 201 (44ms)
+[ERROR NO CONTROLADO] PrismaClientKnownRequestError: 
+Invalid `prisma.inscripciones.create()` invocation:
+
+
+The provided value for the column is too long for the column's type. Column: (not available)
+    at zr.handleRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:8286)
+    at zr.handleAndLogRequestError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7581)
+    at zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7288)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+    at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+  code: 'P2000',
+  meta: {
+    modelName: 'inscripciones',
+    driverAdapterError: DriverAdapterError: LengthMismatch
+        at PrismaPgAdapter.onError (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:678:11)
+        at PrismaPgAdapter.performIO (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:673:12)
+        at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        at async PrismaPgAdapter.queryRaw (C:\Users\stefa\Desktop\SicuExposoftware\Backend\node_modules\@prisma\adapter-pg\dist\index.js:604:30)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:44621)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:45065)
+        at async e.interpretNode (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:46285)
+        at async e.run (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:15:43335)
+        at async e.execute (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:61:815)
+        at async jt.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:62:2401)
+        at async Object.singleLoader (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:6569)
+        at async zr.request (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:69:7175)
+        at async a (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\generated\prisma\runtime\client.js:79:6862)
+        at async createInscripcion (C:\Users\stefa\Desktop\SicuExposoftware\Backend\src\controllers\inscripcion.controller.js:7:29) {
+      cause: [Object]
+    }
+  },
+  clientVersion: '7.8.0'
+}
+[31mPOST[0m /sicu/inscripciones → 500 (10ms)
+Error upload: LIMIT_FILE_SIZE File too large
+[33mPOST[0m /sicu/inscripciones → 400 (87ms)
+Error upload: LIMIT_FILE_SIZE File too large
+[33mPOST[0m /sicu/inscripciones → 400 (56ms)

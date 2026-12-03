@@ -1,0 +1,6 @@
+node_modules/
+# Se regeneran con: npm run fixtures (pesan ~43 MB)
+fixtures/
+
+# Salida cruda de 46 MB; resultados.json (280 KB) si se sube
+resultados/newman_report.json

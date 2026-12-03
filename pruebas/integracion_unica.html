@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+:root{--ok:#2e9d4f;--mal:#e0443a;--ink:#1f2937;--gris:#6b7280;--borde:#e5e7eb;--mor:#5b3fd1}
+*{box-sizing:border-box}html{font-size:calc(100vw/120)}
+body{margin:0;background:#eceef3;color:var(--ink);font:1rem/1.4 Segoe UI,Arial,sans-serif}
+.barra{background:#35404f;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2rem;font-size:1.15rem}
+.barra b{font-weight:600}.chips{display:flex;gap:2rem}.chips span{display:flex;gap:.5rem;align-items:center}
+.chips .v{color:#7be0a0}.chips .r{color:#ff8b83}
+.tira{height:.3rem;background:linear-gradient(90deg,var(--ok) 85%,var(--mal) 0)}
+.diapo{min-height:calc(100vw*9/16 - 4.5rem);padding:2.2rem 3rem;display:flex;flex-direction:column;gap:1.6rem;background:#fff}
+.diapo h1{margin:0;font-size:2.7rem;color:#1b2540}.diapo .sub{color:var(--gris);font-size:1.3rem;margin-top:-1rem}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.kpi{border:.1rem solid var(--borde);border-radius:1rem;padding:1.3rem 1.6rem;display:flex;gap:1.3rem;align-items:center}
+.kpi .dona{width:6.5rem;height:6.5rem;flex:none}.kpi h2{margin:0;font-size:1.25rem;color:var(--gris);font-weight:600}
+.kpi .n{font-size:3.2rem;font-weight:700;line-height:1.1}.kpi .n small{font-size:1.4rem;color:var(--gris);font-weight:500}
+.kpi p{margin:.2rem 0 0;font-size:1.05rem;color:var(--gris)}
+.kpi.total{background:#1b2540;color:#fff;border:0}.kpi.total h2,.kpi.total p{color:#c9d0e4}
+.hall{display:grid;grid-template-columns:1.15fr 1fr;gap:1.6rem;align-items:start}
+.barras{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem 2rem}.bar{display:grid;grid-template-columns:11rem 1fr 3rem;gap:.8rem;align-items:center;font-size:1.1rem}.pista{height:.9rem;background:#f3d4d1;border-radius:1rem;overflow:hidden}.pista div{height:100%;background:var(--ok)}.bar b{text-align:right}
+.panel{border:.1rem solid var(--borde);border-radius:1rem;padding:1.2rem 1.6rem}
+.panel h2{margin:0 0 .7rem;font-size:1.45rem}.panel li{margin:.35rem 0;font-size:1.12rem}
+.panel ul{margin:0;padding-left:1.3rem}.panel .mal{color:var(--mal);font-weight:600}.panel .ok{color:var(--ok);font-weight:600}
+.pie{color:var(--gris);font-size:.95rem;display:flex;justify-content:space-between}
+main{max-width:84rem;margin:auto;padding:2.2rem 1.5rem}main h2.sec{font-size:1.8rem;margin:2.4rem 0 1rem;color:#1b2540}
+.tarjeta{background:#fff;border-radius:.8rem;box-shadow:0 .1rem .4rem #0002;margin-bottom:1.3rem;overflow:hidden}
+.tarjeta header{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.4rem}
+.tarjeta h3{margin:0;font-size:1.25rem;font-weight:600}.meta{display:flex;gap:1.2rem;color:var(--gris);font-size:.95rem;margin-top:.3rem}
+.meta .v{color:var(--ok)}.meta .r{color:var(--mal)}.dona{flex:none}
+.fila{display:flex;gap:.9rem;align-items:flex-start;padding:.55rem 1.4rem;border-top:.1rem solid var(--borde);font-size:1.02rem}
+.fila i{flex:none;width:1.4rem;height:1.4rem;border-radius:50%;color:#fff;font-style:normal;font-size:.85rem;display:grid;place-items:center;margin-top:.1rem}
+.fila.ok i{background:var(--ok)}.fila.mal i{background:var(--mal)}.fila>div{flex:1}.fila>span{color:var(--gris);font-size:.9rem}
+.fila small{display:block;color:var(--gris);font-size:.88rem;margin-top:.1rem}.fila.mal small{color:var(--mal)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:.8rem;overflow:hidden;box-shadow:0 .1rem .4rem #0002;font-size:.98rem}
+td,th{padding:.45rem .9rem;text-align:left;border-top:.1rem solid var(--borde)}th{background:#35404f;color:#fff;border:0}
+tr.ok .est{color:var(--ok);font-weight:600}tr.mal .est{color:var(--mal);font-weight:600}tr.mal{background:#fff6f5}
+details summary{cursor:pointer;font-size:1.2rem;font-weight:600;margin:.8rem 0}
+@media print{.diapo{page-break-after:always}}
+</style><style>html{font-size:16px}body{background:#fff}main{padding:1rem;max-width:none}.tarjeta{margin:0}</style></head><body><main><section class="tarjeta">
+    <header><div><h3>Integración (3-7) RegistrarDatos – CrearInscripcion()</h3>
+      <div class="meta"><span>⏱ 8.4s</span><span>▣ 2</span><span class="v">✓ 2</span></div></div>
+      <svg class="dona" viewBox="0 0 36 36" width="44" height="44"><circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--ok)" stroke-width="4" opacity="1"/></svg></header>
+    <div class="fila ok"><i>✓</i><div><b>CI-01</b> Inscripción con documentos válidos<small>Inscripción PENDIENTE con las rutas de los 2 PDF y confirmación en pantalla.</small></div><span>4.3s</span></div><div class="fila ok"><i>✓</i><div><b>CI-02</b> Documento no permitido o mayor a 5 MB<small>Docx rechazado por el backend (400) y PDF de 7 MB rechazado por la interfaz; no se guarda nada.</small></div><span>4.1s</span></div>
+  </section></main></body></html>
